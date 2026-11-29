@@ -5,8 +5,8 @@ body-classes: section-teaching
 ---
 
 ::: {.callout-note}
-## Currently Teaching: Fall 2026
-One section each of Calculus 2 (MATH 120) and Linear Algebra (MATH 232)
+## Currently Teaching: Winter 2027
+One section each of Calculus 3 (MATH 210) and Error-Correcting Codes (MATH 295)
 :::
 
 :::: {.side-heading}
@@ -18,16 +18,15 @@ One section each of Calculus 2 (MATH 120) and Linear Algebra (MATH 232)
 ### Carleton College
 
 - MATH 232 **Linear Algebra**, [Spring 2027]{.small}
-- MATH 210 **Calculus 3**, [Spring 2027, Winter 2027]{.small}
-- MATH 295 **Error-correcting Codes**, [Winter 2027]{.small}
-- MATH 232 **Linear Algebra** [Current]{.current-badge}\
+- MATH 210 **Calculus 3**, [Spring 2027]{.small}
+- MATH 295 **Error-correcting Codes** [Current]{.current-badge}\
+  [Winter 2027: [syllabus](tbd)]{.course-terms}
+- MATH 210 **Calculus 3** [Current]{.current-badge}\
+  [Winter 2027: [syllabus](tbd)]  ·  [Spring 2026: [syllabus](documents/syllabi/Carleton/Syllabus_MATH210_S26.pdf)]{.course-terms}
+- MATH 232 **Linear Algebra**\
   [Fall 2026: [syllabus](documents/syllabi/Carleton/Syllabus_MATH232_F26.pdf)]{.course-terms}
 - MATH 120 **Calculus 2** [Current]{.current-badge}\
-  [Fall 2026: [syllabus](documents/syllabi/Carleton/Syllabus_MATH120_F26.pdf)]{.course-terms}
-- MATH 210 **Calculus 3**\
-  [Spring 2026: [syllabus](documents/syllabi/Carleton/Syllabus_MATH210_S26.pdf)]{.course-terms}
-- MATH 120 **Calculus 2**\
-  [Spring 2026: [syllabus](documents/syllabi/Carleton/Syllabus_MATH120_S26.pdf)]{.course-terms}
+  [Fall 2026: [syllabus](documents/syllabi/Carleton/Syllabus_MATH120_F26.pdf)]  ·  [Spring 2026: [syllabus](documents/syllabi/Carleton/Syllabus_MATH120_S26.pdf)]{.course-terms}
 - MATH 282 **Number Theory**\
   [Winter 2026: [syllabus](documents/syllabi/Carleton/Syllabus_MATH282_W26.pdf), [notes](documents/notes/MATH282_LectureNotes_W26.pdf)]{.course-terms}
 - MATH 111 **Introduction to Calculus**\
