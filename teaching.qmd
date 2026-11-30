@@ -22,11 +22,11 @@ One section each of Calculus 3 (MATH 210) and Error-Correcting Codes (MATH 295)
 - MATH 295 **Error-correcting Codes** [Current]{.current-badge}\
   [Winter 2027: syllabus coming soon]{.course-terms}
 - MATH 210 **Calculus 3** [Current]{.current-badge}\
-  [Winter 2027: syllabus coming soon  ·  Spring 2026: [syllabus](documents/syllabi/Carleton/Syllabus_MATH210_S26.pdf)]{.course-terms}
+  [Winter 2027: syllabus coming soon  ·  Spring 2026: [syllabus](documents/syllabi/Carleton/Syllabus_MATH210_S26.pdf), [desmos gallery](https://www.desmos.com/gallery/0a5f0f8c-b6ea-4c14-90dd-203a631b9010)]{.course-terms}
 - MATH 232 **Linear Algebra**\
-  [Fall 2026: [syllabus](documents/syllabi/Carleton/Syllabus_MATH232_F26.pdf)]{.course-terms}
+  [Fall 2026: [syllabus](documents/syllabi/Carleton/Syllabus_MATH232_F26.pdf), [desmos gallery](https://www.desmos.com/gallery/35d866c7-429f-4857-a42f-794c51303fd7)]{.course-terms}
 - MATH 120 **Calculus 2**\
-  [Fall 2026: [syllabus](documents/syllabi/Carleton/Syllabus_MATH120_F26.pdf)  ·  Spring 2026: [syllabus](documents/syllabi/Carleton/Syllabus_MATH120_S26.pdf)]{.course-terms}
+  [Fall 2026: [syllabus](documents/syllabi/Carleton/Syllabus_MATH120_F26.pdf), [desmos gallery](https://www.desmos.com/gallery/661c8376-b27e-4308-a798-f1067e056853)  ·  Spring 2026: [syllabus](documents/syllabi/Carleton/Syllabus_MATH120_S26.pdf)]{.course-terms}
 - MATH 282 **Number Theory**\
   [Winter 2026: [syllabus](documents/syllabi/Carleton/Syllabus_MATH282_W26.pdf), [notes](documents/notes/MATH282_LectureNotes_W26.pdf)]{.course-terms}
 - MATH 111 **Introduction to Calculus**\
