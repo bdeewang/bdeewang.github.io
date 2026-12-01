@@ -756,3 +756,12 @@ a.tab-ref, .entry-meta a.tab-ref {
   #quarto-header .quarto-navbar-tools,
   #quarto-header #quarto-search { flex: none; }
 }
+
+// Phones: body text at 16px (instead of 18px). Everything sized in rem shrinks with it;
+// the menu keeps its own phone size (13.5px) so it doesn't shrink a second time.
+@media (max-width: 575.98px) {
+  :root { font-size: 16px; }
+  #quarto-header .navbar-nav .nav-link,
+  #quarto-header .navbar-nav.me-auto .nav-item + .nav-item::before,
+  #quarto-header .dropdown-item { font-size: 13.5px; }
+}
