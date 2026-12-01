@@ -165,7 +165,8 @@ details[open] > summary {
 // ---------------------------------------------------------------------------
 
 #quarto-header {
-  position: static !important;
+  position: relative !important;   // in flow like before, but its menus stay above the page text
+  z-index: 1030;
   transform: none !important;
   background: transparent;
   border: 0;
@@ -329,6 +330,15 @@ body.nav-fixed {
 #quarto-header .dropdown-item:hover,
 #quarto-header .dropdown-item.active {
   color: $link-hover-color;
+}
+// Phones: drop-down items shrink with the rest of the menu
+@media (max-width: 575.98px) {
+  #quarto-header .dropdown-item {
+    font-size: 0.75rem;
+    letter-spacing: 0.04em;
+    padding: 0.25rem 0.75rem;
+  }
+  #quarto-header .dropdown-menu { min-width: 7.5rem; }
 }
 
 // Sub-pages show underneath their menu item (Articles/Travel under Research, LoR/UC Santa Cruz under Service):
@@ -653,10 +663,12 @@ a.menu-ref, .entry-meta a.menu-ref {
   text-transform: uppercase;
   letter-spacing: 0.07em;
   color: $muted-color;
-  text-decoration: none;
+  text-decoration: underline;
   &:hover { color: $link-hover-color; }
 }
 
 // Reading groups list: term in grey after the title
-.rg-term { color: $muted-color; margin-left: .3rem; }
+.rg-term { color: $muted-color; }
+#rg .tag { color: inherit; border-color: currentColor; }   // Organiser tag in the title's colour
 #rg > ul { margin-top: .6rem; list-style-type: disc; }
+.entry-meta .abstract-toggle { margin: 0 0 0 .6rem !important; vertical-align: baseline; --bs-btn-padding-y: 0; --bs-btn-padding-x: .45rem; --bs-btn-font-size: .85rem; --bs-btn-line-height: 1.35; }   // "View" button on the same line as the years
