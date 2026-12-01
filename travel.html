@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-681e6ac4ef41fd55b004f11cc713dc09.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-7be407eed7d2713499c081554256d235.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-f3b1cb826f65d1fe76d49c9d823b36e8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -112,10 +112,25 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="./teaching.html"> 
 <span class="menu-text">Teaching</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./service.html"> 
-<span class="menu-text">Service</span></a>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-service" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Service</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-service">    
+        <li>
+    <a class="dropdown-item" href="./service.html">
+ <span class="dropdown-text">Activities</span></a>
   </li>  
+        <li>
+    <a class="dropdown-item" href="./mentoring.html">
+ <span class="dropdown-text">Mentoring</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./letters.html">
+ <span class="dropdown-text">Letters</span></a>
+  </li>  
+    </ul>
+  </li>
   <li class="nav-item">
     <a class="nav-link" href="./writing.html"> 
 <span class="menu-text">Writing</span></a>
@@ -226,7 +241,7 @@ ul.task-list li input[type="checkbox"] {
 <ul>
 <li>(Jun 14–16) Speaking at <a href="https://ctnt-summer.math.uconn.edu/conference-24/">CTNT Conference</a> at University of Connecticut, CT</li>
 <li>(May 4–5) Speaking at <a href="https://www.ams.org/meetings/sectional/2299_program.html">AMS Spring Western Sectional Meeting</a>, San Francisco, CA</li>
-<li>(Apr 20–21) Speaking at &amp; Attending <a href="https://www.ustars.org/">USTARS</a> at University of Iowa, IA</li>
+<li>(Apr 20–21) Speaking at &amp; Attending <a href="https://www.ryanmoruzzi.com/ustars">USTARS</a> at University of Iowa, IA</li>
 <li>(Apr 5–6; online) Attending <a href="https://sites.google.com/view/mathforallnola/past-editions/2024-m4a-new-orleans?authuser=0">Math for All</a></li>
 <li>(Apr 2–5; online) Attending <a href="https://www.slmath.org/workshops/1096">CIME: Teaching-Focused Faculty as Change Agents</a> at MSRI/SLMath, Berkeley, CA</li>
 <li>(Mar 25–29) <a href="https://aimath.org/programs/squares/">SQuaREs, AIM</a>, Pasadena, CA</li>
@@ -254,7 +269,7 @@ ul.task-list li input[type="checkbox"] {
 <li>(Jun 4–10) Attending <a href="https://www.ams.org/learning-careers/profdev/research-communities/2023MRC-Stacks">AMS’s MRC: Explicit Computations with Stacks</a> at Java Center, NY</li>
 <li>(May 6) Speaking at <a href="https://www.ams.org/meetings/sectional/2299_program.html">AMS Spring Western Sectional Meeting</a>, Fresno, CA</li>
 <li>(Mar 22–24) Attending <a href="https://www.slmath.org/workshops/1059">CIME: Mentoring for Equity</a> at MSRI/SLMath, Berkeley, CA</li>
-<li>(Mar 18–19) Speaking at &amp; Attending <a href="https://www.ustars.org/">USTARS</a> at University of Washington, WA</li>
+<li>(Mar 18–19) Speaking at &amp; Attending <a href="https://www.ryanmoruzzi.com/ustars">USTARS</a> at University of Washington, WA</li>
 <li>(Mar 4–8) Attending <a href="https://swc-math.github.io/aws/2023/index.html">Arizona Winter School: Unlikely Intersections</a> at University of Arizona, AZ</li>
 <li>(Feb 6–10) Attending <a href="https://www.slmath.org/workshops/977">Introductory Workshop: Diophantine Geometry</a> at MSRI/SLMath, Berkeley, CA</li>
 <li>(Jan 4–7) Attending <a href="https://jointmathematicsmeetings.org/meetings/national/jmm2023/2270_program.html">Joint Mathematics Meetings</a> in Boston, MA
@@ -298,7 +313,7 @@ ul.task-list li input[type="checkbox"] {
 2017-19
 </summary>
 <ul>
-<li>(Mar 11–13 2019) Attending <a href="https://www.indiascienceandtechnology.gov.in/conferences-and-seminars/conferences-seminars/international-conference-number-theory-icnt">International Conference on Number Theory</a> at IISER Thiruvananthapuram, India</li>
+<li>(Mar 11–13 2019) Attending International Conference on Number Theory at IISER Thiruvananthapuram, India</li>
 </ul>
 </details>
 <details>
@@ -351,8 +366,6 @@ ul.task-list li input[type="checkbox"] {
   //    clickable; only the sub-line is yellow. Add a line here for any other such page:
   //      "page-file-name": ["menu item's page", "text to show", keep exact capitals?]
   const SUBPAGES = {
-    "letters":      ["service", "LoR", true],
-    "ucsc-service": ["service", "UC Santa Cruz", false],
   };
   if (SUBPAGES[here]) {
     const [parent, label, keepCase] = SUBPAGES[here];
