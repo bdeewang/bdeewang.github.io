@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-681e6ac4ef41fd55b004f11cc713dc09.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-23528d3ac3cf07adca83c9278a2a78a6.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-051314d1c1de55fbecaa3056e435da0c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -207,32 +207,50 @@ ul.task-list li input[type="checkbox"] {
 
 
 <!-- Header tweaks, run on every page:
-     1. Drop-down menus (e.g. Research): on one of their pages the current page shows under the
-        menu item with an L-shaped connector:  RESEARCH ▾ / └─ ARTICLES.
+     1. Sub-pages show under their menu item with an L-shaped connector, e.g. RESEARCH ▾ / └─ ARTICLES
+        (drop-down pages) and SERVICE / └─ LoR (pages listed in SUBPAGES below).
      2. Every page except the homepage shows its own title in the header (e.g. TEACHING) instead of the
         name, and the (^_^) link on the right becomes "Deewang Bhamidipati" (links home). -->
 <script>
 (function () {
-  // 1. Drop-down breadcrumb
+  // 1. Show the current page underneath its menu item, with an L-shaped connector, without
+  //    moving anything on the menu line:   RESEARCH ▾ | TEACHING | SERVICE | …
+  //                                        └─ ARTICLES
   const here = (location.pathname.split("/").pop() || "index.html").replace(/\.html$/, "");
+  const page = function (a) { return (a.getAttribute("href") || "").split("/").pop().replace(/\.html$/, ""); };
+  function addSub(link, label, keepCase) {
+    const sub = document.createElement("span");
+    sub.className = "menu-sub" + (keepCase ? " keep-case" : "");
+    sub.innerHTML = '<span class="menu-branch">└─</span>';
+    sub.appendChild(document.createTextNode(label));
+    link.appendChild(sub);
+    link.classList.add("has-sub");
+    document.getElementById("quarto-header").classList.add("has-menu-sub");
+  }
+
+  // a) Drop-down menus (Research > Articles / Travel): the menu item turns yellow too
   document.querySelectorAll("#quarto-header .nav-item.dropdown").forEach(function (dd) {
-    const item = Array.from(dd.querySelectorAll(".dropdown-item")).find(function (a) {
-      return (a.getAttribute("href") || "").split("/").pop().replace(/\.html$/, "") === here;
-    });
+    const item = Array.from(dd.querySelectorAll(".dropdown-item")).find(function (a) { return page(a) === here; });
     if (!item) return;
     const toggle = dd.querySelector(".dropdown-toggle");
-    // Show the current page underneath the menu item, without moving anything on the menu line:
-    //   RESEARCH ▾ | TEACHING | …
-    //   └─ ARTICLES
-    const sub = document.createElement("span");
-    sub.className = "menu-sub";
-    sub.innerHTML = '<span class="menu-branch">└─</span>';
-    sub.appendChild(document.createTextNode(item.textContent.trim()));
-    toggle.appendChild(sub);
-    toggle.classList.add("active", "has-sub");
-    document.getElementById("quarto-header").classList.add("has-menu-sub");
+    addSub(toggle, item.textContent.trim());
+    toggle.classList.add("active");
     item.classList.add("active");
   });
+
+  // b) Pages that belong under a plain menu item. The menu item keeps its normal colour and stays
+  //    clickable; only the sub-line is yellow. Add a line here for any other such page:
+  //      "page-file-name": ["menu item's page", "text to show", keep exact capitals?]
+  const SUBPAGES = {
+    "letters":      ["service", "LoR", true],
+    "ucsc-service": ["service", "UC Santa Cruz", false],
+  };
+  if (SUBPAGES[here]) {
+    const [parent, label, keepCase] = SUBPAGES[here];
+    const link = Array.from(document.querySelectorAll("#quarto-header .navbar-nav.me-auto .nav-link"))
+      .find(function (a) { return page(a) === parent; });
+    if (link) addSub(link, label, keepCase);
+  }
 
   // 2. Page title in the header
   const title = document.querySelector("#title-block-header h1.title");
