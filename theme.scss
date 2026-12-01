@@ -336,30 +336,17 @@ body.nav-fixed {
 //   └─ ARTICLES
 // (built by _header-title.html)
 #quarto-header .dropdown-toggle.has-sub {
-  display: inline-flex;
-  align-items: baseline;
-  &::after { display: none; }        // the caret moves next to RESEARCH instead
-}
-#quarto-header .menu-stack {
-  display: inline-flex;
-  flex-direction: column;
-  line-height: inherit;              // same line height as the other menu items, so RESEARCH stays level
-}
-#quarto-header .menu-caret {         // same size and height as the normal drop-down arrow
-  display: inline-block;
-  width: 0;
-  height: 0;
-  margin-left: 0.35em;
-  vertical-align: 0.15em;
-  border-top: 0.3em solid;
-  border-right: 0.28em solid transparent;
-  border-bottom: 0;
-  border-left: 0.28em solid transparent;
-}
+  position: relative;                // the └─ line is placed under it, outside the menu's layout,
+}                                    // so the arrow and the | after RESEARCH never move
 #quarto-header .menu-sub {
-  margin-top: -0.15em;               // keep the └─ line snug under RESEARCH
-  margin-left: 0.15em;
+  position: absolute;
+  top: calc(100% - 0.15em);
+  left: 0.15em;
   white-space: nowrap;
+  pointer-events: none;
+}
+#quarto-header.has-menu-sub .navbar-nav.me-auto {
+  padding-bottom: 1.35em;            // room for the └─ line
 }
 #quarto-header .menu-branch {
   font-family: $font-family-monospace;

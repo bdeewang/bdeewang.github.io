@@ -13,23 +13,16 @@
     });
     if (!item) return;
     const toggle = dd.querySelector(".dropdown-toggle");
-    const label = toggle.querySelector(".menu-text");
-    // Show the current page underneath the menu item:   RESEARCH ▾
-    //                                                    └─ ARTICLES
-    const top = document.createElement("span");
-    top.textContent = label.textContent.trim();
-    const caret = document.createElement("span");
-    caret.className = "menu-caret";
-    top.appendChild(caret);
+    // Show the current page underneath the menu item, without moving anything on the menu line:
+    //   RESEARCH ▾ | TEACHING | …
+    //   └─ ARTICLES
     const sub = document.createElement("span");
     sub.className = "menu-sub";
     sub.innerHTML = '<span class="menu-branch">└─</span>';
     sub.appendChild(document.createTextNode(item.textContent.trim()));
-    label.textContent = "";
-    label.className += " menu-stack";
-    label.appendChild(top);
-    label.appendChild(sub);
+    toggle.appendChild(sub);
     toggle.classList.add("active", "has-sub");
+    document.getElementById("quarto-header").classList.add("has-menu-sub");
     item.classList.add("active");
   });
 
