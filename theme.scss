@@ -331,19 +331,23 @@ body.nav-fixed {
   color: $link-hover-color;
 }
 
-// On Articles / Travel the Research item shows the current page underneath it:
+// Sub-pages show underneath their menu item (Articles/Travel under Research, LoR/UC Santa Cruz under Service):
 //   RESEARCH ▾ | TEACHING | …
 //   └─ ARTICLES
 // (built by _header-title.html)
-#quarto-header .dropdown-toggle.has-sub {
+#quarto-header .has-sub {
   position: relative;                // the └─ line is placed under it, outside the menu's layout,
-}                                    // so the arrow and the | after RESEARCH never move
+}                                    // so the arrow and the dividers never move
 #quarto-header .menu-sub {
   position: absolute;
   top: calc(100% - 0.15em);
   left: 0.15em;
   white-space: nowrap;
-  pointer-events: none;
+  pointer-events: none;              // not clickable; the menu item above it is
+  color: $link-hover-color;          // the current page is always yellow
+}
+#quarto-header .menu-sub.keep-case {
+  text-transform: none;              // e.g. "LoR" keeps its capitals
 }
 #quarto-header.has-menu-sub .navbar-nav.me-auto {
   padding-bottom: 1.35em;            // room for the └─ line
