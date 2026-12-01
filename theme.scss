@@ -672,3 +672,76 @@ a.menu-ref, .entry-meta a.menu-ref {
 #rg .tag { color: inherit; border-color: currentColor; }   // Organiser tag in the title's colour
 #rg > ul { margin-top: .6rem; list-style-type: disc; }
 .entry-meta .abstract-toggle { margin: 0 0 0 .6rem !important; vertical-align: baseline; --bs-btn-padding-y: 0; --bs-btn-padding-x: .45rem; --bs-btn-font-size: .85rem; --bs-btn-line-height: 1.35; }   // "View" button on the same line as the years
+
+// ---------------------------------------------------------------------------
+// Tabs (Teaching page): uppercase like the menu, section colour for the open tab.
+// Tabs that don't fit move into a "More" drop-down (script in teaching.qmd).
+// ---------------------------------------------------------------------------
+#quarto-content .panel-tabset .nav-tabs {
+  flex-wrap: nowrap;
+  column-gap: clamp(0.8rem, 2.4vw, 1.6rem);   // shrinks smoothly with the window
+  padding-left: 0;
+  margin: 1.2rem 0 0;
+  border-bottom: 1px solid $muted-color;
+}
+#quarto-content .panel-tabset .nav-tabs > li { margin: 0 !important; padding: 0; flex: none; }
+#quarto-content .panel-tabset .nav-tabs .nav-link {
+  margin: 0 !important;
+  padding: 0.5rem 0;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  color: $muted-color;
+  font-size: clamp(0.72rem, 0.55rem + 0.5vw, 0.85rem);   // shrinks smoothly with the window
+  text-transform: uppercase;
+  letter-spacing: clamp(0.4px, 0.1vw, 0.8px);
+  text-decoration: none;
+  white-space: nowrap;
+}
+#quarto-content .panel-tabset .nav-tabs .nav-link:hover,
+#quarto-content .panel-tabset .nav-tabs .nav-link:focus { color: var(--accent); }
+#quarto-content .panel-tabset .nav-tabs .nav-link.active { color: var(--accent); border-bottom-color: var(--accent); }
+#quarto-content .panel-tabset .tab-content { border: 0; padding: 1.2rem 0 0; }
+#quarto-content .panel-tabset .tab-pane > :is(h3, p):first-child { margin-top: 0; }
+
+// the "More" drop-down
+#quarto-content .panel-tabset .tab-more .dropdown-toggle::after {
+  vertical-align: 0.2em; border-top-width: 0.3em; border-left-width: 0.28em; border-right-width: 0.28em; margin-left: 0.3em;
+}
+#quarto-content .panel-tabset .tab-more .dropdown-menu {
+  background-color: $box-bg; border: 1px solid $muted-color; border-radius: 4px;
+  margin: 0; padding: 0.3rem 0; min-width: 9rem;
+}
+#quarto-content .panel-tabset .tab-more .dropdown-menu > li { margin: 0 !important; padding: 0; }
+#quarto-content .panel-tabset .tab-more .dropdown-item {
+  font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.06em; text-decoration: none;
+  color: $muted-color; padding: 0.35rem 0.8rem; background: transparent !important;
+}
+#quarto-content .panel-tabset .tab-more .dropdown-item:hover,
+#quarto-content .panel-tabset .tab-more .dropdown-item.active { color: var(--accent); }
+
+// Courses tab: title across the top, Carleton | UC Santa Cruz side by side (stacked when narrow)
+.tab-title {
+  display: block;
+  font-size: $h2-font-size;
+  font-weight: 600;
+  color: var(--accent);
+  margin: 0;
+}
+p:has(> .tab-title) { margin-bottom: 0.7rem; }
+.two-col {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(24rem, 100%), 1fr));
+  column-gap: 3rem;
+  h3 { margin-top: 0 !important; padding-top: 0; }
+}
+
+// A link to a tab in running text, styled like the tab: e.g. "also listed under TA & TUTORING"
+a.tab-ref, .entry-meta a.tab-ref {
+  font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em;
+  color: $muted-color; text-decoration: underline;
+  &:hover { color: var(--accent); }
+}
+#quarto-content .panel-tabset p:has(> .tab-title) + section > h3:first-child { margin-top: 0 !important; }
+#quarto-content .panel-tabset p:has(> .tab-title):not(:first-child) { margin-top: 2rem; }   // a second title inside a tab, e.g. "Tutor"
+.tab-title .tab-title-plain { color: $body-color; font-size: 1rem; font-weight: 400; }   // e.g. "Tutor · Shiv Nadar University"

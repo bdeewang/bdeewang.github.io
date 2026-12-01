@@ -9,20 +9,24 @@ body-classes: section-teaching
 One section each of Calculus 3 (MATH 210) and Error-Correcting Codes (MATH 295)
 :::
 
-:::: {.side-heading}
-::: {.side-label}
-## Instructor of Record
-:::
+This page collects my teaching, both as instructor of record and as a teaching assistant, along with my broader work in pedagogy: professional development, course design, and training other teaching assistants.
 
-::: {.side-content}
+::: {.panel-tabset}
+
+## Courses
+
+[Instructor of Record]{.tab-title}
+
+:::: {.two-col}
+::: {}
 ### Carleton College
 
 - MATH 232 **Linear Algebra**, [Spring 2027]{.small}
 - MATH 210 **Calculus 3**, [Spring 2027]{.small}
 - MATH 295 **Error-correcting Codes** [Current]{.current-badge}\
-  [Winter 2027: syllabus coming soon]{.course-terms}
+  [Winter 2027: syllabus]{.course-terms}
 - MATH 210 **Calculus 3** [Current]{.current-badge}\
-  [Winter 2027: syllabus coming soon  ·  Spring 2026: [syllabus](documents/syllabi/Carleton/Syllabus_MATH210_S26.pdf), [desmos gallery](https://www.desmos.com/gallery/0a5f0f8c-b6ea-4c14-90dd-203a631b9010)]{.course-terms}
+  [Winter 2027: syllabus  ·  Spring 2026: [syllabus](documents/syllabi/Carleton/Syllabus_MATH210_S26.pdf), [desmos gallery](https://www.desmos.com/gallery/0a5f0f8c-b6ea-4c14-90dd-203a631b9010)]{.course-terms}
 - MATH 232 **Linear Algebra**\
   [Fall 2026: [syllabus](documents/syllabi/Carleton/Syllabus_MATH232_F26.pdf), [desmos gallery](https://www.desmos.com/gallery/35d866c7-429f-4857-a42f-794c51303fd7)]{.course-terms}
 - MATH 120 **Calculus 2**\
@@ -31,7 +35,9 @@ One section each of Calculus 3 (MATH 210) and Error-Correcting Codes (MATH 295)
   [Winter 2026: [syllabus](documents/syllabi/Carleton/Syllabus_MATH282_W26.pdf), [notes](documents/notes/MATH282_LectureNotes_W26.pdf)]{.course-terms}
 - MATH 111 **Introduction to Calculus**\
   [Winter 2026: [syllabus](documents/syllabi/Carleton/Syllabus_MATH111_W26.pdf), [notes](documents/notes/MATH111_CombinedNotes_W26.pdf)  ·  Fall 2025: [syllabus](documents/syllabi/Carleton/Syllabus_MATH111_F25.pdf)]{.course-terms}
+:::
 
+::: {}
 ### UC Santa Cruz
 
 - MATH 134 **Cryptography**\
@@ -53,8 +59,68 @@ One section each of Calculus 3 (MATH 210) and Error-Correcting Codes (MATH 295)
 :::
 ::::
 
-<details>
-<summary>Teaching Assistant</summary>
+## Professional Dev
+
+[Professional Development]{.tab-title}
+
+### Programmes & Fellowships
+
+- **[Project NExT](https://maa.org/maa-project-next/)** [Current]{.current-badge}\
+  [Fellow, Silver '26 cohort · Mathematical Association of America]{.entry-meta}
+- **[Research Experiences for Undergraduate Faculty (REUF)](https://reuf.aimath.org/)**\
+  [Participant · American Institute of Mathematics · July 2026 · Project: *Formalising Mathematics in Lean*]{.entry-meta}
+- **[Graduate Pedagogy Fellow](https://tlc.ucsc.edu/programs/graduate-pedagogy-fellows/)**, Mathematics\
+  [Teaching & Learning Center · UC Santa Cruz · Winter–Spring 2024]{.entry-meta}
+- **[Educational Group for Enrichment in Data Science](https://sites.google.com/ucsc.edu/edgedsprogram/) (edge-DS)**\
+  [[Foundations Scholar](https://sites.google.com/ucsc.edu/edgedsprogram/foundation-scholars) 2023–⁠24 · [Interdisciplinary Scholar](https://sites.google.com/ucsc.edu/edgedsprogram/interdisciplinary-fellows) 2024–⁠25 · [Integration Program](https://sites.google.com/ucsc.edu/edgedsprogram/integration-program) Summer 2025]{.entry-meta}
+
+### Certificates & Workshops · Teaching & Learning Center, UC Santa Cruz
+
+- **Equity-Minded Mentoring Certificate**\
+  [Winter 2023]{.entry-meta}
+- **Integrated Course Design for Remote Instruction Certificate**\
+  [Spring 2020]{.entry-meta}
+- **Course Design & Delivery Certificate**\
+  [Spring 2020]{.entry-meta}
+- **Teaching for Equity Certificate**\
+  [Spring 2020]{.entry-meta}
+- **[Preparing for Inclusive Teaching](https://tlc.ucsc.edu/programs/preparing-for-inclusive-teaching/)**\
+  [Participant · Sep 2019, Sep 2020]{.entry-meta}
+- **Teaching as an Ethical Practice** (online)\
+  [Fall 2019]{.entry-meta}
+
+## Course Dev
+
+[Course Development]{.tab-title}
+
+- **[Curricular Innovation Grant](https://www.carleton.edu/news/stories/curricular-innovation-grants-2026/)** to develop MATH 295 *Error-correcting Codes*\
+  [Carleton College · 2026]{.entry-meta}
+- **Graduate Teaching Fellow**, *Online Course Development*\
+  [UC Santa Cruz · Spring 2024, Spring 2025]{.entry-meta}
+- **Graduate Student Researcher**, *Redesigning Calculus in the Life Sciences*\
+  [UC Santa Cruz · Summer 2021, 2023, 2024]{.entry-meta}
+
+## TA Training
+
+[Teaching Assistant Training]{.tab-title}
+
+- **Teaching Assistant, *Pedagogy of Mathematics***: MATH 288A (for TAs) and MATH 288B (for GSIs)\
+  [UC Santa Cruz · Winter 2023, Fall 2024 · also listed under [TA &amp; Tutoring](#ta-tutoring){.tab-ref}]{.entry-meta}
+- **[Preparing for Inclusive Teaching](https://tlc.ucsc.edu/programs/preparing-for-inclusive-teaching/)**\
+  [Graduate Student Facilitator · Teaching & Learning Center · UC Santa Cruz · Sep 2023, Sep 2024]{.entry-meta}
+- **[Summer GSI Peer Support Team](https://tlc.ucsc.edu/programs/summer-gsi-peer-support-team/)**\
+  [Teaching & Learning Center · UC Santa Cruz · Spring–Summer 2021]{.entry-meta}
+
+### Pedagogy Talks
+
+- ***TA Orientation: Your First Day as a TA***, with [Jennifer Guerrero](https://sites.google.com/view/jennifer-s-guerrero/)\
+  [Math Summit 2024 · UC Santa Cruz · Sep 2024]{.entry-meta}
+- ***The Role of TAs in Transformative Education***, with Nandini Bhattacharya\
+  [Math Summit 2023 · UC Santa Cruz · Sep 2023]{.entry-meta}
+
+## TA &amp; Tutoring
+
+[Teaching Assistant]{.tab-title}
 
 **UC Santa Cruz**
 
@@ -72,30 +138,86 @@ One section each of Calculus 3 (MATH 210) and Error-Correcting Codes (MATH 295)
 
 - MAT260 **Linear Algebra**, [Fall 2015]{.small}
 
-</details>
-
-<details>
-<summary>Other</summary>
-
-**Course Development, UC Santa Cruz**
-
-- **Graduate Teaching Fellow**, *Online Course Development*, [Spring 2025, 2024]{.small}
-- **Graduate Student Researcher**, *Redesigning Calculus in the Life Sciences*, [Summer 2024, 2023, 2021]{.small}
-
-**Pedagogical Development, UC Santa Cruz**
-
-- *Graduate Student Facilitator*, [**Preparing for Inclusive Teaching**](https://tlc.ucsc.edu/programs/preparing-for-inclusive-teaching/), [Sep 2024, 2023]{.small}
-- **[Graduate Pedagogy Fellow](https://tlc.ucsc.edu/programs/graduate-pedagogy-fellows/), Mathematics**, [Winter - Spring 2024]{.small}
-- **[Educational Group for Enrichment in Data Science](https://sites.google.com/ucsc.edu/edgedsprogram/) (edge-DS)**\
-  Participant, *[Integration Program](https://sites.google.com/ucsc.edu/edgedsprogram/integration-program)*, [Summer 2025]{.small}\
-  *[Interdisciplinary Scholar](https://sites.google.com/ucsc.edu/edgedsprogram/interdisciplinary-fellows)*, [Fall 2024 - Spring 2025]{.small}\
-  *[Foundations Scholar](https://sites.google.com/ucsc.edu/edgedsprogram/foundation-scholars)*, [Fall 2023 - Spring 2024]{.small}
-- [**Summer GSI Peer Support Team**](https://tlc.ucsc.edu/programs/summer-gsi-peer-support-team/), [Spring - Summer 2021]{.small}
-
-**Tutor, Shiv Nadar University**
+[Tutor [· **Shiv Nadar University**]{.tab-title-plain}]{.tab-title}
 
 - MAT260 **Linear Algebra**, [Spring 2015]{.small}
 - MAT284 **Probability and Statistics**, [Spring 2015]{.small}
 - MAT101 **Calculus I**, [Fall 2014]{.small}
+:::
 
-</details>
+```{=html}
+<script>
+// Tabs that don't fit on one line move, from the right, into a "More" drop-down.
+// Re-checked whenever the width changes; a tab moves only when there is truly no room for it.
+document.addEventListener("DOMContentLoaded", () => {
+  document.querySelectorAll(".panel-tabset .nav-tabs").forEach(ul => {
+    const tabs = Array.from(ul.children).filter(li => li.querySelector('[data-bs-toggle="tab"]'));
+    const more = document.createElement("li");
+    more.className = "nav-item dropdown tab-more";
+    more.innerHTML = '<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">More</a><ul class="dropdown-menu dropdown-menu-end"></ul>';
+    const menu = more.querySelector(".dropdown-menu");
+    const toggle = more.querySelector(".dropdown-toggle");
+    const items = tabs.map(li => {
+      const tab = li.querySelector('[data-bs-toggle="tab"]');
+      const item = document.createElement("li");
+      item.innerHTML = '<a class="dropdown-item" href="#"></a>';
+      item.firstChild.textContent = tab.textContent.trim();
+      item.firstChild.addEventListener("click", e => { e.preventDefault(); bootstrap.Tab.getOrCreateInstance(tab).show(); });
+      item.firstChild.setAttribute("href", "#" + tab.textContent.trim().toLowerCase().replace(/&/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""));
+      menu.appendChild(item);
+      return item;
+    });
+    ul.appendChild(more);
+
+    let hidden = 0;
+    const sync = () => {
+      const open = tabs.findIndex(li => li.querySelector(".nav-link.active"));
+      toggle.classList.toggle("active", open >= tabs.length - hidden);
+      items.forEach((it, i) => it.firstElementChild.classList.toggle("active", i === open));
+    };
+    const fit = () => {
+      // measure everything at its natural width
+      tabs.forEach(li => li.style.display = "");
+      more.style.display = "";
+      const gap = parseFloat(getComputedStyle(ul).columnGap) || 0;
+      const w = tabs.map(li => li.getBoundingClientRect().width);
+      const moreW = more.getBoundingClientRect().width;
+      const avail = ul.clientWidth;
+      const total = w.reduce((a, b) => a + b, 0) + gap * (w.length - 1);
+      let k = tabs.length;
+      if (total > avail + 0.5) {
+        // as many tabs as fit alongside "More"
+        k = 0; let used = moreW;
+        while (k < tabs.length && used + w[k] + gap <= avail + 0.5) { used += w[k] + gap; k++; }
+        k = Math.max(k, 1);
+      }
+      hidden = tabs.length - k;
+      tabs.forEach((li, i) => li.style.display = i < k ? "" : "none");
+      items.forEach((it, i) => it.style.display = i < k ? "none" : "");
+      more.style.display = hidden ? "" : "none";
+      sync();
+    };
+    // Each tab gets its own address, e.g. teaching.html#ta-training
+    const slug = t => t.toLowerCase().replace(/&/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+    const links = tabs.map(li => li.querySelector('[data-bs-toggle="tab"]'));
+    const bySlug = {};
+    links.forEach(a => { a.dataset.slug = slug(a.textContent.trim()); a.setAttribute("href", "#" + a.dataset.slug); bySlug[a.dataset.slug] = a; });
+    const openFromHash = scroll => {
+      const a = bySlug[decodeURIComponent(location.hash.slice(1))];
+      if (!a) return;
+      bootstrap.Tab.getOrCreateInstance(a).show();
+      if (scroll) ul.scrollIntoView({ block: "start" });
+    };
+    ul.addEventListener("shown.bs.tab", e => {
+      sync();
+      if (e.target.dataset.slug) history.replaceState(null, "", "#" + e.target.dataset.slug);
+    });
+    window.addEventListener("hashchange", () => openFromHash(true));
+    openFromHash(false);
+    new ResizeObserver(fit).observe(ul);
+    document.fonts && document.fonts.ready.then(fit);
+    fit();
+  });
+});
+</script>
+```
