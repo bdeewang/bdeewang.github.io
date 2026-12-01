@@ -1,5 +1,5 @@
 ---
-title: "Research > Travel"
+title: "Travel"
 description: "Travel for talks and events"
 body-classes: section-research
 ---
@@ -10,7 +10,7 @@ body-classes: section-research
 
 - (Aug 4–7) Attending [MAA MathFest](https://maa.org/event/mathfest/) in New Orleans, LA
 - (Apr 17–18) Attending [Spring Central Sectional Meeting](https://www.ams.org/meetings/sectional/spring2027c) in Iowa City, IA
-  - Speaking in *Recent Advances in Algebraic Number Theory and Arithmetic Geometry*
+  - Speaking in [Recent Advances in Algebraic Number Theory and Arithmetic Geometry](https://www.ams.org/meetings/sectional/2334_program.html)
 - (Feb 9) Seminar talk in [Five College Number Theory Seminar](https://dmzb.github.io/FCNTS.github.io/) at Amherst College, MA
 - (Jan 12–14) Attending [Joint Mathematics Meetings](https://jointmathematicsmeetings.org/jmm) in Chicago, IL
   - (Jan 12) Speaking in [Special Session on Arithmetic Geometry & Algebraic Groups](https://jointmathematicsmeetings.org/jmm)

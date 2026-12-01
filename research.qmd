@@ -1,5 +1,5 @@
 ---
-title: "Research > Articles"
+title: "Articles"
 description: "Ongoing and published research and related activities"
 body-classes: section-research
 ---

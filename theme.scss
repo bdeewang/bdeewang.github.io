@@ -331,6 +331,40 @@ body.nav-fixed {
   color: $link-hover-color;
 }
 
+// On Articles / Travel the Research item shows the current page underneath it:
+//   RESEARCH ▾ | TEACHING | …
+//   └─ ARTICLES
+// (built by _header-title.html)
+#quarto-header .dropdown-toggle.has-sub {
+  display: inline-flex;
+  align-items: baseline;
+  &::after { display: none; }        // the caret moves next to RESEARCH instead
+}
+#quarto-header .menu-stack {
+  display: inline-flex;
+  flex-direction: column;
+  line-height: 1.35;
+}
+#quarto-header .menu-caret {
+  display: inline-block;
+  margin-left: 0.35em;
+  vertical-align: 0.15em;
+  border-top: 0.3em solid;
+  border-left: 0.28em solid transparent;
+  border-right: 0.28em solid transparent;
+}
+#quarto-header .menu-sub {
+  margin-left: 0.15em;
+  white-space: nowrap;
+}
+#quarto-header .menu-branch {
+  font-family: $font-family-monospace;
+  font-size: 1.05em;
+  letter-spacing: 0;
+  color: $muted-color;
+  margin-right: 0.4em;
+}
+
 // Page titles go in the header ("RESEARCH" with "← HOME" on the right, see _header-title.html),
 // so the title/description block at the top of each page is hidden.
 // (Only when JavaScript runs; otherwise the normal title stays visible.)
