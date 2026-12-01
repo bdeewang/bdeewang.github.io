@@ -8,7 +8,7 @@
 
 <meta name="description" content="Ongoing and published research and related activities">
 
-<title>Research &gt; Articles – Deewang Bhamidipati</title>
+<title>Articles – Deewang Bhamidipati</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-681e6ac4ef41fd55b004f11cc713dc09.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-b817801d0673a03d067b0ede3b97f39d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-881e26aedae9b2a2b98a93ea114ee221.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -170,7 +170,7 @@ window.Quarto = {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Research &gt; Articles</h1>
+<h1 class="title">Articles</h1>
 </div>
 
 <div>
@@ -287,7 +287,8 @@ You can view my [travel schedule for upcoming talks and events here](travel.qmd)
 
 
 <!-- Header tweaks, run on every page:
-     1. Drop-down menus (e.g. Research): on one of their pages the menu reads "Research > Articles".
+     1. Drop-down menus (e.g. Research): on one of their pages the current page shows under the
+        menu item with an L-shaped connector:  RESEARCH ▾ / └─ ARTICLES.
      2. Every page except the homepage shows its own title in the header (e.g. TEACHING) instead of the
         name, and the (^_^) link on the right becomes "Deewang Bhamidipati" (links home). -->
 <script>
@@ -301,8 +302,22 @@ You can view my [travel schedule for upcoming talks and events here](travel.qmd)
     if (!item) return;
     const toggle = dd.querySelector(".dropdown-toggle");
     const label = toggle.querySelector(".menu-text");
-    label.textContent = label.textContent.trim() + " > " + item.textContent.trim();
-    toggle.classList.add("active");
+    // Show the current page underneath the menu item:   RESEARCH ▾
+    //                                                    └─ ARTICLES
+    const top = document.createElement("span");
+    top.textContent = label.textContent.trim();
+    const caret = document.createElement("span");
+    caret.className = "menu-caret";
+    top.appendChild(caret);
+    const sub = document.createElement("span");
+    sub.className = "menu-sub";
+    sub.innerHTML = '<span class="menu-branch">└─</span>';
+    sub.appendChild(document.createTextNode(item.textContent.trim()));
+    label.textContent = "";
+    label.className += " menu-stack";
+    label.appendChild(top);
+    label.appendChild(sub);
+    toggle.classList.add("active", "has-sub");
     item.classList.add("active");
   });
 
