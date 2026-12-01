@@ -6,7 +6,7 @@ aliases:
   - drp.html        # old address bdeewang.com/drp redirects here
 ---
 
-From 2020 to 2025, I mentored 20 reading projects with 14 students through the [Directed Reading Program](https://sites.google.com/ucsc.edu/drp-math/) at UC Santa Cruz. Through **[Twoples](https://sites.google.com/view/twoples/home)**, I mentored four projects with three students at Binghamton University, Carleton College and the University of Delhi, India between 2021 and 2022; Twoples is modelled after DRP but is entirely remote and therefore allows for non-US participants.
+From 2020 to 2025, I mentored 20 reading projects with 14 students through the [Directed Reading Program](https://sites.google.com/ucsc.edu/drp-math/) at UC Santa Cruz. Through [Twoples](https://sites.google.com/view/twoples/home), I mentored four projects with three students at Binghamton University, Carleton College and the University of Delhi, India between 2021 and 2022; Twoples is modelled after DRP but is entirely remote and therefore allows for non-US participants.
 
 ## Directed Reading Program
 
@@ -39,7 +39,7 @@ From 2020 to 2025, I mentored 20 reading projects with 14 students through the [
 - Yijia Sun, **Error Correction Codes**, [Fall 2021]{.small}
 - Anna Yoon, **Elliptic Curve Cryptography**, [Winter 2020]{.small}
 
-## [Twoples](https://sites.google.com/view/twoples/home)
+## **[Twoples](https://sites.google.com/view/twoples/home)**
 
 - Lillian Frey, **Linear Codes**, [Sep - Dec 2022]{.small}\
   [Binghamton University]{.small}
