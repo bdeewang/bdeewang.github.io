@@ -745,3 +745,14 @@ a.tab-ref, .entry-meta a.tab-ref {
 #quarto-content .panel-tabset p:has(> .tab-title) + section > h3:first-child { margin-top: 0 !important; }
 #quarto-content .panel-tabset p:has(> .tab-title):not(:first-child) { margin-top: 2rem; }   // a second title inside a tab, e.g. "Tutor"
 .tab-title .tab-title-plain { color: $body-color; font-size: 1rem; font-weight: 400; }   // e.g. "Tutor · Shiv Nadar University"
+
+// Phones: keep the name and search icon together on the first line. A long page title
+// (e.g. TRAVEL & TALKS) shrinks a little first, and only wraps onto two lines if it still doesn't fit.
+@media (max-width: 575.98px) {
+  #quarto-header .navbar-brand-container { flex: 1 1 0; min-width: 0; margin-right: 0.75rem !important; }
+  #quarto-header .navbar-brand { line-height: 1.25; }
+  #quarto-header .navbar-title { font-size: clamp(0.85rem, 4vw, 1.111rem); line-height: 1.25; }
+  #quarto-header .navbar-nav.ms-auto,
+  #quarto-header .quarto-navbar-tools,
+  #quarto-header #quarto-search { flex: none; }
+}
