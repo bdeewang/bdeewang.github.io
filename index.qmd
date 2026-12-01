@@ -23,11 +23,13 @@ Email's the best way to get in touch: `bdeewang "at" carleton "dot" edu`
 **Friends & Collaborators.**\
 [Niven Achenjang](https://people.math.harvard.edu/~achenjang/), [Sophie Aiken](https://www.msudenver.edu/faculty-staff/sophie-aiken/), [Malachi Alexander](https://malachialexander.com/), [Emerald Andrews](https://www.washcoll.edu/people_departments/faculty/estacy2.php), [Santiago Arango-Pineros](https://sarangop1728.github.io/), [Maria Fox](https://sites.google.com/view/mariafox/), [Heidi Goodson](https://sites.google.com/site/heidigoodson/), [Steven Groen](https://sites.google.com/view/stevengroen), [Jennifer Guerrero](https://sites.google.com/view/jennifer-s-guerrero/), [Aashraya Jha](https://sites.google.com/view/aashrayajha/home), [Caleb Ji](https://math.columbia.edu/~calebji/), [Rose Lopez](https://math.berkeley.edu/people/grad/rose-lopez), [Nariel Monteiro](https://www.narielmonteiro.com/), [Sandra Nair](https://sites.google.com/view/sandra-nair), [Ryan Pugh](https://foothill.edu/math/directory.html), [David Rubinstein](https://drubinstein.com/), [Soumya Sankar](https://sites.google.com/site/soumya3sankar/)
 
-I subscribe to the following ([updated](https://fardila.com/#:~:text=Axiom%201.%20Mathematical,dignity%20and%20respect.)) axioms by [Federico Ardila](https://fardila.com/), which first appeared [here](http://www.ams.org/publications/journals/notices/201610/rnoti-p1164.pdf):
+I subscribe to the following ([updated](https://fardila.com/#:~:text=Axiom%201.%20Mathematical,dignity%20and%20respect.)) axioms by [Federico Ardila Mantilla](https://fardila.com/), which first appeared [here](http://www.ams.org/publications/journals/notices/201610/rnoti-p1164.pdf):
 
 - **Axiom 1.** Mathematical potential is equally present in different groups, irrespective of geographic, demographic, and economic boundaries.
 - **Axiom 2.** Everyone can have joyful, meaningful, and empowering mathematical experiences.
 - **Axiom 3.** Mathematics is a powerful, malleable tool that can be shaped and used differently by various communities to serve their needs.
 - **Axiom 4.** Every student deserves to be treated with dignity and respect.
 
-> *These statements should not sound revolutionary, and considering the current practices of the mathematical society, they are a pressing call to action.* — Prof. Ardila
+::: {.axiom-quote}
+*These statements should not sound revolutionary, and considering the current practices of the mathematical society, they are a pressing call to action.* [— Prof. Ardila Mantilla]{.aq-sig}
+:::

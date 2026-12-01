@@ -37,6 +37,8 @@ $service:        #9DD49C;
 $service-dark:   #3E7A3D;
 $resources:      #F6CD94;
 $resources-dark: #8A6420;
+$writing:        #D6A9E0;   // soft lilac
+$writing-dark:   #7A3F86;
 
 /*-- scss:rules --*/
 
@@ -100,7 +102,7 @@ body.section-research  { --accent: #{$research};  --accent-dark: #{$research-dar
 body.section-teaching  { --accent: #{$teaching};  --accent-dark: #{$teaching-dark}; }
 body.section-service   { --accent: #{$service};   --accent-dark: #{$service-dark}; }
 body.section-resources { --accent: #{$resources}; --accent-dark: #{$resources-dark}; }
-body.section-writing   { --accent: #{$resources}; --accent-dark: #{$resources-dark}; }  // Writing: the old Resources page's yellow
+body.section-writing   { --accent: #{$writing};   --accent-dark: #{$writing-dark}; }    // Writing: soft lilac
 
 // Section headings (##) take the page's accent colour
 body[class*="section-"] #quarto-content h2 {
@@ -781,3 +783,9 @@ a.tab-ref, .entry-meta a.tab-ref {
   #quarto-content .panel-tabset .nav-tabs .nav-link,
   #quarto-content .panel-tabset .tab-more .dropdown-item { font-size: 13.5px; letter-spacing: 0.04em; }
 }
+
+// Home page: the line under the four axioms. Slightly smaller so it fits on one line on a wide screen;
+// the signature sits flush right at the end of the last line if there is room, otherwise on the next line.
+.axiom-quote { font-size: 0.94rem; margin: 0.8rem 0 1rem; }
+.axiom-quote p { display: flow-root; margin: 0; }
+.axiom-quote .aq-sig { float: right; margin-left: 1.5em; font-style: normal; }
