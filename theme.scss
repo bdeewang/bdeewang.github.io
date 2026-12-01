@@ -304,8 +304,8 @@ body.nav-fixed {
 
 // Research drop-down (Articles / Travel), styled like the rest of the menu
 #quarto-header .dropdown-toggle::after {
-  vertical-align: 0.15em;
-  margin-left: 0.35em;
+  vertical-align: 0.24em;            // arrow centred on the capitals
+  margin-left: -0.06em;              // pulled in close to RESEARCH (the space before it does the rest)
   border-top-width: 0.3em;
   border-left-width: 0.28em;
   border-right-width: 0.28em;
