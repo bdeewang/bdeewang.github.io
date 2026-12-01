@@ -343,17 +343,21 @@ body.nav-fixed {
 #quarto-header .menu-stack {
   display: inline-flex;
   flex-direction: column;
-  line-height: 1.35;
+  line-height: inherit;              // same line height as the other menu items, so RESEARCH stays level
 }
-#quarto-header .menu-caret {
+#quarto-header .menu-caret {         // same size and height as the normal drop-down arrow
   display: inline-block;
+  width: 0;
+  height: 0;
   margin-left: 0.35em;
   vertical-align: 0.15em;
   border-top: 0.3em solid;
-  border-left: 0.28em solid transparent;
   border-right: 0.28em solid transparent;
+  border-bottom: 0;
+  border-left: 0.28em solid transparent;
 }
 #quarto-header .menu-sub {
+  margin-top: -0.15em;               // keep the └─ line snug under RESEARCH
   margin-left: 0.15em;
   white-space: nowrap;
 }
