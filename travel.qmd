@@ -4,19 +4,17 @@ description: "Travel and talks"
 body-classes: section-research
 ---
 
-<!-- Two tabs (Travel, Talks). In Travel: newest first; one fold-open <details> block per academic year;
-     the current year starts open (<details open>). -->
+<!-- Two tabs: each "## " line below starts a tab (## Travel, ## Talks); don't remove them.
+     In Travel: newest first. The current academic year is a [2026-27]{.year-head} line;
+     past years are fold-open <details> blocks. -->
 
-A record of the conferences, workshops and seminars I have attended or spoken at, newest first, along with a list of my talks.
+Conferences, workshops and seminars I have attended or spoken at, in reverse chronological order, along with a list of my talks. Slides are available on request.
 
 ::: {.panel-tabset}
 
 ## Travel
 
-[Travel]{.tab-title}
-
-<details open>
-<summary>2026-27</summary>
+[2026-27]{.year-head}
 
 - (Aug 4–7) Attending [MAA MathFest](https://maa.org/event/mathfest/) in New Orleans, LA
 - (Apr 17–18) Attending [Spring Central Sectional Meeting](https://www.ams.org/meetings/sectional/spring2027c) in Iowa City, IA
@@ -28,8 +26,6 @@ A record of the conferences, workshops and seminars I have attended or spoken at
   - Co-Organising [Project NExT Workshop: *Measuring Impactful Teaching Beyond Course Evaluations*](https://jointmathematicsmeetings.org/jmm)
 - (Nov 30) Colloquium talk at St. Olaf College, MN
 - (Oct 19-22) Attending [K3 Surfaces over Finite Fields](https://icerm.brown.edu/program/semester_research_cluster/sp-f26-rc1) at ICERM in Providence, RI
-
-</details>
 
 <details>
 <summary>2025-26</summary>
@@ -141,8 +137,6 @@ A record of the conferences, workshops and seminars I have attended or spoken at
 </details>
 
 ## Talks
-
-[Talks]{.tab-title}
 
 Will be updated soon.
 

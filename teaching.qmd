@@ -63,7 +63,7 @@ This page collects my teaching, both as instructor of record and as a teaching a
 
 [Professional Development]{.tab-title}
 
-**Programmes & Fellowships**
+[Programmes & Fellowships]{.group-head}
 
 - **[Project NExT](https://maa.org/maa-project-next/)** [Current]{.current-badge}\
   [Fellow, Silver '26 cohort · Mathematical Association of America]{.entry-meta}
@@ -74,7 +74,8 @@ This page collects my teaching, both as instructor of record and as a teaching a
 - **[Educational Group for Enrichment in Data Science](https://sites.google.com/ucsc.edu/edgedsprogram/) (edge-DS)**\
   [[Foundations Scholar](https://sites.google.com/ucsc.edu/edgedsprogram/foundation-scholars) 2023–⁠24 · [Interdisciplinary Scholar](https://sites.google.com/ucsc.edu/edgedsprogram/interdisciplinary-fellows) 2024–⁠25 · [Integration Program](https://sites.google.com/ucsc.edu/edgedsprogram/integration-program) Summer 2025]{.entry-meta}
 
-**Certificates & Workshops · Teaching & Learning Center, UC Santa Cruz**
+[Certificates & Workshops]{.group-head}\
+[Teaching & Learning Center, UC Santa Cruz]{.group-sub}
 
 - **Equity-Minded Mentoring Certificate**\
   [Winter 2023]{.entry-meta}
@@ -111,7 +112,7 @@ This page collects my teaching, both as instructor of record and as a teaching a
 - **[Summer GSI Peer Support Team](https://tlc.ucsc.edu/programs/summer-gsi-peer-support-team/)**\
   [Teaching & Learning Center · UC Santa Cruz · Spring–Summer 2021]{.entry-meta}
 
-**Pedagogy Talks**
+[Talks for TAs]{.group-head}
 
 - ***TA Orientation: Your First Day as a TA***, with [Jennifer Guerrero](https://sites.google.com/view/jennifer-s-guerrero/)\
   [Math Summit 2024 · UC Santa Cruz · Sep 2024]{.entry-meta}

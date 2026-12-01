@@ -765,3 +765,13 @@ a.tab-ref, .entry-meta a.tab-ref {
   #quarto-header .navbar-nav.me-auto .nav-item + .nav-item::before,
   #quarto-header .dropdown-item { font-size: 13.5px; }
 }
+
+// Group headings inside a tab, e.g. "Certificates & Workshops", with an optional smaller subtitle line.
+// Same extra space above them as above a second title in a tab (e.g. "Tutor"); none right under the tab's title.
+.group-head { font-weight: 700; }
+.group-sub  { display: inline-block; font-weight: 700; font-size: 0.95rem; margin-top: 0.1rem; }
+#quarto-content .panel-tabset p:has(> .group-head) { margin-top: 2rem; }
+#quarto-content .panel-tabset p:has(> .tab-title) + p:has(> .group-head) { margin-top: 0; }
+// A year heading on the Travel tab, in the style of the fold-open years below it
+.year-head { display: block; font-size: $h2-font-size; font-weight: 600; color: var(--accent); }
+#quarto-content .panel-tabset p:has(> .year-head) { margin: 0 0 0.6rem; }
