@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-681e6ac4ef41fd55b004f11cc713dc09.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-8a0a4726f45fa9d25b5a776f95e81583.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-8745c103d6448e02f71e342864865ac3.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -104,7 +104,7 @@ ul.task-list li input[type="checkbox"] {
   </li>  
         <li>
     <a class="dropdown-item" href="./travel.html">
- <span class="dropdown-text">Travel</span></a>
+ <span class="dropdown-text">Travel &amp; Talks</span></a>
   </li>  
     </ul>
   </li>
@@ -242,8 +242,7 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
 <p><span class="tab-title">Professional Development</span></p>
-<section id="programmes-fellowships" class="level3">
-<h3 data-anchor-id="programmes-fellowships">Programmes &amp; Fellowships</h3>
+<p><strong>Programmes &amp; Fellowships</strong></p>
 <ul>
 <li><strong><a href="https://maa.org/maa-project-next/">Project NExT</a></strong> <span class="current-badge">Current</span><br>
 <span class="entry-meta">Fellow, Silver ’26 cohort · Mathematical Association of America</span></li>
@@ -254,9 +253,7 @@ ul.task-list li input[type="checkbox"] {
 <li><strong><a href="https://sites.google.com/ucsc.edu/edgedsprogram/">Educational Group for Enrichment in Data Science</a> (edge-DS)</strong><br>
 <span class="entry-meta"><a href="https://sites.google.com/ucsc.edu/edgedsprogram/foundation-scholars">Foundations Scholar</a> 2023–⁠24 · <a href="https://sites.google.com/ucsc.edu/edgedsprogram/interdisciplinary-fellows">Interdisciplinary Scholar</a> 2024–⁠25 · <a href="https://sites.google.com/ucsc.edu/edgedsprogram/integration-program">Integration Program</a> Summer 2025</span></li>
 </ul>
-</section>
-<section id="certificates-workshops-teaching-learning-center-uc-santa-cruz" class="level3">
-<h3 data-anchor-id="certificates-workshops-teaching-learning-center-uc-santa-cruz">Certificates &amp; Workshops · Teaching &amp; Learning Center, UC Santa Cruz</h3>
+<p><strong>Certificates &amp; Workshops · Teaching &amp; Learning Center, UC Santa Cruz</strong></p>
 <ul>
 <li><strong>Equity-Minded Mentoring Certificate</strong><br>
 <span class="entry-meta">Winter 2023</span></li>
@@ -271,7 +268,6 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>Teaching as an Ethical Practice</strong> (online)<br>
 <span class="entry-meta">Fall 2019</span></li>
 </ul>
-</section>
 </div>
 <div id="tabset-1-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-3-tab">
 <p><span class="tab-title">Course Development</span></p>
@@ -294,15 +290,13 @@ ul.task-list li input[type="checkbox"] {
 <li><strong><a href="https://tlc.ucsc.edu/programs/summer-gsi-peer-support-team/">Summer GSI Peer Support Team</a></strong><br>
 <span class="entry-meta">Teaching &amp; Learning Center · UC Santa Cruz · Spring–Summer 2021</span></li>
 </ul>
-<section id="pedagogy-talks" class="level3">
-<h3 data-anchor-id="pedagogy-talks">Pedagogy Talks</h3>
+<p><strong>Pedagogy Talks</strong></p>
 <ul>
 <li><strong><em>TA Orientation: Your First Day as a TA</em></strong>, with <a href="https://sites.google.com/view/jennifer-s-guerrero/">Jennifer Guerrero</a><br>
 <span class="entry-meta">Math Summit 2024 · UC Santa Cruz · Sep 2024</span></li>
 <li><strong><em>The Role of TAs in Transformative Education</em></strong>, with Nandini Bhattacharya<br>
 <span class="entry-meta">Math Summit 2023 · UC Santa Cruz · Sep 2023</span></li>
 </ul>
-</section>
 </div>
 <div id="tabset-1-5" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-5-tab">
 <p><span class="tab-title">Teaching Assistant</span></p>
@@ -331,80 +325,6 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 </div>
-<script>
-// Tabs that don't fit on one line move, from the right, into a "More" drop-down.
-// Re-checked whenever the width changes; a tab moves only when there is truly no room for it.
-document.addEventListener("DOMContentLoaded", () => {
-  document.querySelectorAll(".panel-tabset .nav-tabs").forEach(ul => {
-    const tabs = Array.from(ul.children).filter(li => li.querySelector('[data-bs-toggle="tab"]'));
-    const more = document.createElement("li");
-    more.className = "nav-item dropdown tab-more";
-    more.innerHTML = '<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">More</a><ul class="dropdown-menu dropdown-menu-end"></ul>';
-    const menu = more.querySelector(".dropdown-menu");
-    const toggle = more.querySelector(".dropdown-toggle");
-    const items = tabs.map(li => {
-      const tab = li.querySelector('[data-bs-toggle="tab"]');
-      const item = document.createElement("li");
-      item.innerHTML = '<a class="dropdown-item" href="#"></a>';
-      item.firstChild.textContent = tab.textContent.trim();
-      item.firstChild.addEventListener("click", e => { e.preventDefault(); bootstrap.Tab.getOrCreateInstance(tab).show(); });
-      item.firstChild.setAttribute("href", "#" + tab.textContent.trim().toLowerCase().replace(/&/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""));
-      menu.appendChild(item);
-      return item;
-    });
-    ul.appendChild(more);
-
-    let hidden = 0;
-    const sync = () => {
-      const open = tabs.findIndex(li => li.querySelector(".nav-link.active"));
-      toggle.classList.toggle("active", open >= tabs.length - hidden);
-      items.forEach((it, i) => it.firstElementChild.classList.toggle("active", i === open));
-    };
-    const fit = () => {
-      // measure everything at its natural width
-      tabs.forEach(li => li.style.display = "");
-      more.style.display = "";
-      const gap = parseFloat(getComputedStyle(ul).columnGap) || 0;
-      const w = tabs.map(li => li.getBoundingClientRect().width);
-      const moreW = more.getBoundingClientRect().width;
-      const avail = ul.clientWidth;
-      const total = w.reduce((a, b) => a + b, 0) + gap * (w.length - 1);
-      let k = tabs.length;
-      if (total > avail + 0.5) {
-        // as many tabs as fit alongside "More"
-        k = 0; let used = moreW;
-        while (k < tabs.length && used + w[k] + gap <= avail + 0.5) { used += w[k] + gap; k++; }
-        k = Math.max(k, 1);
-      }
-      hidden = tabs.length - k;
-      tabs.forEach((li, i) => li.style.display = i < k ? "" : "none");
-      items.forEach((it, i) => it.style.display = i < k ? "none" : "");
-      more.style.display = hidden ? "" : "none";
-      sync();
-    };
-    // Each tab gets its own address, e.g. teaching.html#ta-training
-    const slug = t => t.toLowerCase().replace(/&/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-    const links = tabs.map(li => li.querySelector('[data-bs-toggle="tab"]'));
-    const bySlug = {};
-    links.forEach(a => { a.dataset.slug = slug(a.textContent.trim()); a.setAttribute("href", "#" + a.dataset.slug); bySlug[a.dataset.slug] = a; });
-    const openFromHash = scroll => {
-      const a = bySlug[decodeURIComponent(location.hash.slice(1))];
-      if (!a) return;
-      bootstrap.Tab.getOrCreateInstance(a).show();
-      if (scroll) ul.scrollIntoView({ block: "start" });
-    };
-    ul.addEventListener("shown.bs.tab", e => {
-      sync();
-      if (e.target.dataset.slug) history.replaceState(null, "", "#" + e.target.dataset.slug);
-    });
-    window.addEventListener("hashchange", () => openFromHash(true));
-    openFromHash(false);
-    new ResizeObserver(fit).observe(ul);
-    document.fonts && document.fonts.ready.then(fit);
-    fit();
-  });
-});
-</script>
 
 
 
@@ -493,6 +413,82 @@ document.addEventListener("DOMContentLoaded", () => {
   img.addEventListener("click", nextPhoto);
   nextPhoto();
 })();
+</script>
+<!-- Tabs (::: {.panel-tabset}) on any page: each tab gets its own link (page.html#tab-name),
+     and tabs that don't fit on one line move into a "More" drop-down. -->
+<script>
+// Tabs that don't fit on one line move, from the right, into a "More" drop-down.
+// Re-checked whenever the width changes; a tab moves only when there is truly no room for it.
+document.addEventListener("DOMContentLoaded", () => {
+  document.querySelectorAll(".panel-tabset .nav-tabs").forEach(ul => {
+    const tabs = Array.from(ul.children).filter(li => li.querySelector('[data-bs-toggle="tab"]'));
+    const more = document.createElement("li");
+    more.className = "nav-item dropdown tab-more";
+    more.innerHTML = '<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">More</a><ul class="dropdown-menu dropdown-menu-end"></ul>';
+    const menu = more.querySelector(".dropdown-menu");
+    const toggle = more.querySelector(".dropdown-toggle");
+    const items = tabs.map(li => {
+      const tab = li.querySelector('[data-bs-toggle="tab"]');
+      const item = document.createElement("li");
+      item.innerHTML = '<a class="dropdown-item" href="#"></a>';
+      item.firstChild.textContent = tab.textContent.trim();
+      item.firstChild.addEventListener("click", e => { e.preventDefault(); bootstrap.Tab.getOrCreateInstance(tab).show(); });
+      item.firstChild.setAttribute("href", "#" + tab.textContent.trim().toLowerCase().replace(/&/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""));
+      menu.appendChild(item);
+      return item;
+    });
+    ul.appendChild(more);
+
+    let hidden = 0;
+    const sync = () => {
+      const open = tabs.findIndex(li => li.querySelector(".nav-link.active"));
+      toggle.classList.toggle("active", open >= tabs.length - hidden);
+      items.forEach((it, i) => it.firstElementChild.classList.toggle("active", i === open));
+    };
+    const fit = () => {
+      // measure everything at its natural width
+      tabs.forEach(li => li.style.display = "");
+      more.style.display = "";
+      const gap = parseFloat(getComputedStyle(ul).columnGap) || 0;
+      const w = tabs.map(li => li.getBoundingClientRect().width);
+      const moreW = more.getBoundingClientRect().width;
+      const avail = ul.clientWidth;
+      const total = w.reduce((a, b) => a + b, 0) + gap * (w.length - 1);
+      let k = tabs.length;
+      if (total > avail + 0.5) {
+        // as many tabs as fit alongside "More"
+        k = 0; let used = moreW;
+        while (k < tabs.length && used + w[k] + gap <= avail + 0.5) { used += w[k] + gap; k++; }
+        k = Math.max(k, 1);
+      }
+      hidden = tabs.length - k;
+      tabs.forEach((li, i) => li.style.display = i < k ? "" : "none");
+      items.forEach((it, i) => it.style.display = i < k ? "none" : "");
+      more.style.display = hidden ? "" : "none";
+      sync();
+    };
+    // Each tab gets its own address, e.g. teaching.html#ta-training
+    const slug = t => t.toLowerCase().replace(/&/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+    const links = tabs.map(li => li.querySelector('[data-bs-toggle="tab"]'));
+    const bySlug = {};
+    links.forEach(a => { a.dataset.slug = slug(a.textContent.trim()); a.setAttribute("href", "#" + a.dataset.slug); bySlug[a.dataset.slug] = a; });
+    const openFromHash = scroll => {
+      const a = bySlug[decodeURIComponent(location.hash.slice(1))];
+      if (!a) return;
+      bootstrap.Tab.getOrCreateInstance(a).show();
+      if (scroll) ul.scrollIntoView({ block: "start" });
+    };
+    ul.addEventListener("shown.bs.tab", e => {
+      sync();
+      if (e.target.dataset.slug) history.replaceState(null, "", "#" + e.target.dataset.slug);
+    });
+    window.addEventListener("hashchange", () => openFromHash(true));
+    openFromHash(false);
+    new ResizeObserver(fit).observe(ul);
+    document.fonts && document.fonts.ready.then(fit);
+    fit();
+  });
+});
 </script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
