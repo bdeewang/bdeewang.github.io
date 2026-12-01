@@ -27,7 +27,13 @@ website:
       - text: Teaching
         href: teaching.qmd
       - text: Service
-        href: service.qmd
+        menu:
+          - text: Activities
+            href: service.qmd
+          - text: Mentoring
+            href: mentoring.qmd
+          - text: Letters
+            href: letters.qmd
       - text: Writing
         href: writing.qmd
     right:

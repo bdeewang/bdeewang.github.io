@@ -630,3 +630,29 @@ div.callout.callout-style-simple .callout-header {
   vertical-align: 0.15em;
   cursor: default;
 }
+
+// ---- Service page ----
+// Small grey line under an entry: "Co-organiser · Carleton College · 2026–27"
+.entry-meta { display:block; margin-top:.15rem; font-size:.9rem; color:$muted-color; a { color:$body-color; } }
+// Outlined role tag, e.g. [Organiser]{.tag}
+.tag { display:inline-block; margin-left:.35rem; padding:0 .4rem; font-size:.72rem; line-height:1.45; color:$muted-color;
+       border:1px solid $muted-color; border-radius:4px; vertical-align:.12em; }
+#quarto-content .side-heading + .side-heading { margin-top: 2.2rem; }
+
+// Letters / Mentorship buttons with a grey note above each
+.hl-links { display: flex; flex-wrap: wrap; gap: 0.75rem 2.5rem; margin: 1.1rem 0 0.4rem; }
+.hl-link .hl-note { display: block; font-size: 0.9rem; color: $muted-color; margin-bottom: 0.3rem; }
+.hl-link .hl-btn { margin: 0 !important; --bs-btn-font-size: 0.95rem !important; --bs-btn-padding-y: .3rem !important; --bs-btn-padding-x: .8rem !important; }
+
+// Bold stays bold on linked names, e.g. **[Rethinking Number Theory](…)**
+strong a, b a { font-weight: inherit; }
+
+// A reference to a menu item in running text, styled like the menu: e.g. "lecture notes under WRITING"
+a.menu-ref, .entry-meta a.menu-ref {
+  font-size: 0.889rem;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: $muted-color;
+  text-decoration: none;
+  &:hover { color: $link-hover-color; }
+}

@@ -55,7 +55,7 @@ body-classes: section-research
 
 - (Jun 14–16) Speaking at [CTNT Conference](https://ctnt-summer.math.uconn.edu/conference-24/) at University of Connecticut, CT
 - (May 4–5) Speaking at [AMS Spring Western Sectional Meeting](https://www.ams.org/meetings/sectional/2299_program.html), San Francisco, CA
-- (Apr 20–21) Speaking at & Attending [USTARS](https://www.ustars.org/) at University of Iowa, IA
+- (Apr 20–21) Speaking at & Attending [USTARS](https://www.ryanmoruzzi.com/ustars) at University of Iowa, IA
 - (Apr 5–6; online) Attending [Math for All](https://sites.google.com/view/mathforallnola/past-editions/2024-m4a-new-orleans?authuser=0)
 - (Apr 2–5; online) Attending [CIME: Teaching-Focused Faculty as Change Agents](https://www.slmath.org/workshops/1096) at MSRI/SLMath, Berkeley, CA
 - (Mar 25–29) [SQuaREs, AIM](https://aimath.org/programs/squares/), Pasadena, CA
@@ -78,7 +78,7 @@ body-classes: section-research
 - (Jun 4–10) Attending [AMS’s MRC: Explicit Computations with Stacks](https://www.ams.org/learning-careers/profdev/research-communities/2023MRC-Stacks) at Java Center, NY
 - (May 6) Speaking at [AMS Spring Western Sectional Meeting](https://www.ams.org/meetings/sectional/2299_program.html), Fresno, CA
 - (Mar 22–24) Attending [CIME: Mentoring for Equity](https://www.slmath.org/workshops/1059) at MSRI/SLMath, Berkeley, CA
-- (Mar 18–19) Speaking at & Attending [USTARS](https://www.ustars.org/) at University of Washington, WA
+- (Mar 18–19) Speaking at & Attending [USTARS](https://www.ryanmoruzzi.com/ustars) at University of Washington, WA
 - (Mar 4–8) Attending [Arizona Winter School: Unlikely Intersections](https://swc-math.github.io/aws/2023/index.html) at University of Arizona, AZ
 - (Feb 6–10) Attending [Introductory Workshop: Diophantine Geometry](https://www.slmath.org/workshops/977) at MSRI/SLMath, Berkeley, CA
 - (Jan 4–7) Attending [Joint Mathematics Meetings](https://jointmathematicsmeetings.org/meetings/national/jmm2023/2270_program.html) in Boston, MA
@@ -116,7 +116,7 @@ body-classes: section-research
 <details>
 <summary>2017-19</summary>
 
-- (Mar 11–13 2019) Attending [International Conference on Number Theory](https://www.indiascienceandtechnology.gov.in/conferences-and-seminars/conferences-seminars/international-conference-number-theory-icnt) at IISER Thiruvananthapuram, India
+- (Mar 11–13 2019) Attending International Conference on Number Theory at IISER Thiruvananthapuram, India
 
 </details>
 

@@ -2,28 +2,129 @@
 title: "Service"
 description: "Service and outreach activities"
 body-classes: section-service
+aliases:
+  - ucsc-service.html
 ---
 
 ::: {.callout-tip}
-## Letters of Recommendation
-If you're thinking of asking me for a letter of recommendation, I encourage you to read [Letter Writing Information](letters.qmd).
+## Current Service: 2026–⁠27
+Co-organising the Problem Solving Seminar at Carleton College, and the [Experiences in Mathematics](https://sites.google.com/ucsc.edu/experiencesinmath/) seminar series.
 :::
-
-## Outreach and Service
 
 Throughout my academic journey, I've discovered that mathematics becomes most meaningful when shared with others. Moments of connection and growth fuel my passion for mathematics. I believe deeply in making mathematics more accessible and inclusive, which is why I've devoted considerable time to outreach and service activities.
 
-::: {.callout-tip}
-## Experiences in Mathematics
-I am a co-organiser for [**Experiences in Mathematics**](https://sites.google.com/ucsc.edu/experiencesinmath/) seminar series, since Spring 2024, where we invite mathematicians, in the broadest sense of the word, to come and discuss their experiences navigating the professional world as members of minoritised and underrepresented groups.
+:::: {.hl-links}
+::: {.hl-link}
+[Thinking of asking me for a letter?]{.hl-note}
+[Letters of Recommendation →](letters.qmd){.btn .btn-accent .hl-btn}
+:::
+::: {.hl-link}
+[Student projects under me]{.hl-note}
+[Undergraduate Mentorship →](mentoring.qmd){.btn .btn-accent .hl-btn}
+:::
+::::
+
+:::: {.side-heading}
+::: {.side-label}
+## Departmental
 :::
 
-## Wider Community
+::: {.side-content}
+### Carleton College
 
-I am a participant and supporter of the [Rethinking Number Theory (RNT)](https://sites.google.com/view/rethinkingnumbertheory/) program. I served as the founding Graduate Student Mentor for [RNT 5 (2024)](https://sites.google.com/view/rethinkingnumbertheory-5/projects). I have co-organised special sessions highlighting the work done at RNT at the AWM Research Symposium (2025, 2023) and the MAA MathFest (2024).
+- **Problem Solving Seminar** [Current]{.current-badge}\
+  [Co-organiser · Carleton College · 2026–⁠27]{.entry-meta}
+- **PORTALS**, the intra-departmental seminar on research and pedagogy\
+  [Co-organiser · Carleton College · 2025–⁠26]{.entry-meta}
 
-I have also co-organised a special session on Curves and Abelian Varieties in characteristic *p* at the AWM Research Symposium (2025).
+### UC Santa Cruz
 
-## Archive
+- **Head TA** (now Teaching Support and Administrative Coordinator)\
+  [Mathematics Department · UC Santa Cruz · 2022–⁠2025]{.entry-meta}
+- **Peer Support Program** for first-year graduate students\
+  [Co-founder and co-organiser · UC Santa Cruz · 2021–⁠2025]{.entry-meta}
+- **Prelim Study Sessions**\
+  [Study leader in Algebra, Analysis and Geometry · UC Santa Cruz · 2022–⁠2025]{.entry-meta}
+- **Mathematics Department DEI Committee**\
+  [Founding graduate student representative · UC Santa Cruz · 2020–⁠2022]{.entry-meta}
+- **GSI Support sessions** during COVID\
+  [Host · UC Santa Cruz · Feb–Aug 2021]{.entry-meta}
+:::
+::::
 
-View my outreach and service activities while at **[UC Santa Cruz →](ucsc-service.qmd)**.
+:::: {.side-heading}
+::: {.side-label}
+## Professional Community
+:::
+
+::: {.side-content}
+- **Project NExT Workshop:** *Measuring Impactful Teaching Beyond Course Evaluations*\
+  [Co-organiser · Joint Mathematics Meetings · Jan 2027]{.entry-meta}
+- **[Rethinking Number Theory](https://sites.google.com/view/rethinkingnumbertheory/)**\
+  [Founding Graduate Student Mentor, [RNT 5](https://sites.google.com/view/rethinkingnumbertheory-5/projects) · 2024]{.entry-meta}
+- **Special Sessions on Rethinking Number Theory**\
+  [Co-organiser · AWM Research Symposium 2025, 2023 · MAA MathFest 2024]{.entry-meta}
+- **Special Session on Curves and Abelian Varieties in Characteristic *p***\
+  [Co-organiser · AWM Research Symposium · 2025]{.entry-meta}
+:::
+::::
+
+:::: {.side-heading}
+::: {.side-label}
+## Outreach
+:::
+
+::: {.side-content}
+- **[Experiences in Mathematics](https://sites.google.com/ucsc.edu/experiencesinmath/)** [Current]{.current-badge}\
+  [Co-organiser · UC Santa Cruz · Spring 2024 –]{.entry-meta}
+- **[Project for Inmate Education (PIE)](https://www.physics.ucsc.edu/news-events/community-programs/index.html)**\
+  [Co-director · Santa Cruz Main Jail · 2023–⁠2025]{.entry-meta}
+- **[Math Student Circle](https://www.xacademy.org/math)**\
+  [Instructor (Cryptography, Eulerian Circuits, Four Colour Theorem) · Cabrillo College, Santa Cruz]{.entry-meta}
+- **[Math Teachers’ Circle](https://people.ucsc.edu/~pmorale5/mtc/)**\
+  [Session leader (Gerrymandering) · Santa Cruz]{.entry-meta}
+:::
+::::
+
+:::: {.side-heading}
+::: {.side-label}
+## Programs & Seminars
+:::
+
+::: {.side-content}
+- **[Directed Reading Program](https://sites.google.com/ucsc.edu/drp-math/)**\
+  [Organiser · UC Santa Cruz · 2021–⁠2025 · [my mentees →](mentoring.qmd)]{.entry-meta}
+- **[AWM Chapter](https://sites.google.com/ucsc.edu/awm/)**\
+  [Co-founder (2020) and President (2022–⁠23) · UC Santa Cruz]{.entry-meta}
+- **EmpowHER Hour**, an AWM initiative\
+  [Co-organiser · UC Santa Cruz · 2022–⁠2023]{.entry-meta}
+- **Graduate Colloquium**\
+  [Organiser, with David Rubinstein · UC Santa Cruz · 2020–⁠2022]{.entry-meta}
+- **Undergraduate Colloquium**\
+  [Organiser, as a member of the AWM EC · UC Santa Cruz · 2022]{.entry-meta}
+- ***What are you reading?*** seminar\
+  [Co-organiser · UC Santa Cruz · 2023]{.entry-meta}
+- **Category Theory Learning Seminar**\
+  [Co-organiser · UC Santa Cruz · 2022 · lecture notes under [Writing](writing.qmd){.menu-ref}]{.entry-meta}
+- **Reading groups**\
+  [Graduate reading groups at UC Santa Cruz · 2020–⁠2024]{.entry-meta}
+  [More](#rg){.btn .btn-outline-accent .abstract-toggle data-bs-toggle="collapse" data-bs-target="#rg" role="button" aria-expanded="false"}
+
+  ::: {#rg .collapse .abstract}
+  *p*-adic Hodge Theory [Organiser]{.tag} · Fall 2024\
+  Tropical Geometry [Organiser]{.tag} · Spring 2024\
+  Abelian Varieties over Finite Fields [Organiser]{.tag} · Fall 2023\
+  Derived Categories of Permutation Modules · Spring 2023\
+  Canonical Induction Formulas · Spring 2023\
+  Topological Data Analysis [Organiser]{.tag} · Winter 2023\
+  Stacks [Organiser]{.tag} · Fall 2022\
+  Pointless Topology and Triangulated Categories · Fall 2022\
+  Stable Homotopy Theory · Winter & Spring 2022\
+  Étale Cohomology [Organiser]{.tag} · Fall 2021\
+  (Modular) Representation Theory · Summer 2021\
+  Local Class Field Theory · Spring & Summer 2021\
+  Homological Algebra [Organiser]{.tag} · Spring 2021\
+  *A Course in Arithmetic* by J.-P. Serre [Organiser]{.tag} · Winter & Summer 2020
+  :::
+:::
+::::
