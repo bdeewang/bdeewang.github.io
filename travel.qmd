@@ -8,7 +8,7 @@ body-classes: section-research
      In Travel: newest first. The current academic year is a [2026-27]{.year-head} line;
      past years are fold-open <details> blocks. -->
 
-Conferences, workshops and seminars I have attended or spoken at, in reverse chronological order, along with a list of my talks. Slides are available on request.
+Conferences, workshops and seminars I have attended or spoken at, in reverse chronological order, along with a list of my talks.
 
 ::: {.panel-tabset}
 
