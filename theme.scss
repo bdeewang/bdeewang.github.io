@@ -656,3 +656,7 @@ a.menu-ref, .entry-meta a.menu-ref {
   text-decoration: none;
   &:hover { color: $link-hover-color; }
 }
+
+// Reading groups list: term in grey after the title
+.rg-term { color: $muted-color; margin-left: .3rem; }
+#rg > ul { margin-top: .6rem; list-style-type: disc; }

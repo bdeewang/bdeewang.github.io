@@ -110,21 +110,21 @@ Throughout my academic journey, I've discovered that mathematics becomes most me
   [Graduate reading groups at UC Santa Cruz · 2020–⁠2024]{.entry-meta}
   [More](#rg){.btn .btn-outline-accent .abstract-toggle data-bs-toggle="collapse" data-bs-target="#rg" role="button" aria-expanded="false"}
 
-  ::: {#rg .collapse .abstract}
-  *p*-adic Hodge Theory [Organiser]{.tag} · Fall 2024\
-  Tropical Geometry [Organiser]{.tag} · Spring 2024\
-  Abelian Varieties over Finite Fields [Organiser]{.tag} · Fall 2023\
-  Derived Categories of Permutation Modules · Spring 2023\
-  Canonical Induction Formulas · Spring 2023\
-  Topological Data Analysis [Organiser]{.tag} · Winter 2023\
-  Stacks [Organiser]{.tag} · Fall 2022\
-  Pointless Topology and Triangulated Categories · Fall 2022\
-  Stable Homotopy Theory · Winter & Spring 2022\
-  Étale Cohomology [Organiser]{.tag} · Fall 2021\
-  (Modular) Representation Theory · Summer 2021\
-  Local Class Field Theory · Spring & Summer 2021\
-  Homological Algebra [Organiser]{.tag} · Spring 2021\
-  *A Course in Arithmetic* by J.-P. Serre [Organiser]{.tag} · Winter & Summer 2020
+  ::: {#rg .collapse}
+  - *p*-adic Hodge Theory [Fall 2024]{.rg-term} [Organiser]{.tag}
+  - Tropical Geometry [Spring 2024]{.rg-term} [Organiser]{.tag}
+  - Abelian Varieties over Finite Fields [Fall 2023]{.rg-term} [Organiser]{.tag}
+  - Derived Categories of Permutation Modules [Spring 2023]{.rg-term}
+  - Canonical Induction Formulas [Spring 2023]{.rg-term}
+  - Topological Data Analysis [Winter 2023]{.rg-term} [Organiser]{.tag}
+  - Stacks [Fall 2022]{.rg-term} [Organiser]{.tag}
+  - Pointless Topology and Triangulated Categories [Fall 2022]{.rg-term}
+  - Stable Homotopy Theory [Winter & Spring 2022]{.rg-term}
+  - Étale Cohomology [Fall 2021]{.rg-term} [Organiser]{.tag}
+  - (Modular) Representation Theory [Summer 2021]{.rg-term}
+  - Local Class Field Theory [Spring & Summer 2021]{.rg-term}
+  - Homological Algebra [Spring 2021]{.rg-term} [Organiser]{.tag}
+  - *A Course in Arithmetic* by J.-P. Serre [Winter & Summer 2020]{.rg-term} [Organiser]{.tag}
   :::
 :::
 ::::
