@@ -1,31 +1,83 @@
 ---
 title: "Letter Writing"
-description: "Information for writing letters of recommendation"
+description: "Information for students asking for letters of recommendation"
 body-classes: section-service
 ---
 
-Below is a list of things I strongly prefer having when I write a letter; not everything may be relevant for you!
+## Letters of Recommendation {.letters-title}
 
-- Please try to let me know at least a **month in advance**. (I will still try to accomodate shorter deadlines, but the letter is likely to be better if I have more time.)
-- A list of links to the **instructions/prompt** for the letter writer, with deadlines.
-- Instructions on **how to submit** (e.g., email to XXX, "you will receive an email", or send me a link, etc).
-- Please also find out things like whether I need to mail a physical letter vs. upload to a web site, if my letter has a different deadline than the rest of your application, and any other special instructions.
-- I have a **strong preference** for PDF or plain text documents. A spreadsheet is also ok but I strongly prefer PDF or plain text.
-- Please **include your name** in the filename of any documents you send me.
-- Who are your **other letter writers**? Include a sentence of context too (e.g., advised my honors thesis).
-- Once you have **drafts** of anything you're submitting please send them to me. The basic principle is that I can't write about something I don't know about.
-- If you are an undergraduate, I'd prefer you send an **unofficial copy of your transcript** too.
+If you are thinking about asking me for a letter of recommendation, **please read this page in its entirety.**
 
-I leave it up to the applicant to make sure that I don't miss the deadline (something which has never happened so don't worry). I ask that you send me frequent email (every week or more as the deadlines grow closer) to remind me. I won't forget but this keeps it at the top of my to-do list. At some point I will then send you an email back saying that I have mailed/uploaded/etc the letter. If you do not receive confirmation from me, then you should assume that I have not submitted your letter and you should pester me.
+I am glad to write letters for students I have taught or worked with, and I want to encourage you to pursue further study, apply for scholarships and programmes, and find jobs. Asking for a letter is rarely taught, so this page explains how the process works, what I need from you, and the conditions under which I will not write a letter.
 
-Finally, on the application page, please use the following for my personal information.
+::: {.callout-note .policy-box collapse="true"}
+## [⚠]{.warn-sym} [Important:]{.warn-word} Industries for which I will not write recommendations
+
+**I will not write letters of recommendation for internships, jobs or other programmes involving any of the following:**
+
+- Policing technologies (including predictive policing, recidivism prediction, etc.);
+- Military applications (such as internships with DoD contractors);
+- Intelligence gathering (such as jobs with the NSA, CSE, GCHQ, etc.);
+- National security think tanks (such as jobs with the IDA);
+- Weapons manufacturing, broadly construed.
+
+**This policy is non-negotiable**, though I am happy to discuss it with anyone who has questions. If it applies to your request, please know that the decision is not personal.
+
+If you are weighing a decision like this, the Just Mathematics Collective's [career resources](https://www.justmathematicscollective.net/career_resources.html) may help.
+:::
+
+### Choosing Your Letter Writers {.l-sec}
+
+**Consider whether I am the best person to write this letter for you.** Think about what the programme involves, and who has seen evidence of your interest, creativity or excellence that is relevant to it. Have our interactions been extensive enough that I can say more than "this person got a good grade in my class"? Letters that speak only to a grade can do more harm than good. Fortunately, at Carleton you have many chances to get to know your professors beyond test scores.
+
+When you ask, it is both reasonable and advisable to ask directly: [“Will you write me a **strong** letter of recommendation?”]{.hl-green} **A weak letter can seriously hurt an application.** If we decide together that I am not the right writer, this is not a judgement of you or your abilities. It most likely means I haven't known you well enough yet to write a strong letter. For programmes that run every year, it can be worth applying the following year. In the meantime you can build those relationships: do outstanding work in courses, show your interest in class, come to office hours, and take the lead in group projects. I am always happy to talk about how.
+
+### What to Send Me {.l-sec}
+
+A good letter is detailed and specific. I will write as many honest, positive things as I can, and the more I know, the more I can say. Once I have agreed, please send:
+
+- **Links to the instructions or prompt** for letter writers, with **deadlines**. Tell me if my letter's deadline is different from the rest of your application.
+- **How to submit**: e.g., by email to someone, an upload link you'll trigger, or a physical letter. Include any other special instructions.
+- **Your materials**: a résumé or CV, and **drafts** of your application essays or personal statements as soon as you have them. I can't write about something I don't know about.
+- **An unofficial copy of your transcript**, if you are an undergraduate.
+- **Your other letter writers**, with a sentence of context for each (e.g., "advised my honours thesis").
+
+I strongly prefer **PDF or plain-text** documents. Please put **your name in the filename** of anything you send.
+
+### Timeline and Reminders {.l-sec}
+
+- Please give me **as much notice as possible, ideally at least a month.** I will try to accommodate shorter deadlines, but the letter is likely to be better with more time.
+- Keeping track of the deadline is your job. Please **email me reminders**, every week or so as deadlines approach. I won't forget, but this keeps your letter at the top of my list.
+- I will email you once I have submitted the letter. **If you haven't heard from me, assume it hasn't been sent, and nudge me.**
+- My colleagues and I write many letters each year. It's an important part of our job, and we want to do it well. A short **thank-you note** to your writers goes a long way.
+
+::: {.callout-tip .contact-box}
+## For the Application Form
 
 **Name:** Deewang Bhamidipati\
 **Affiliation:** Carleton College\
 **Department:** Mathematics\
-**Position/title:** Visiting Assistant Professor\
+**Position:** Visiting Assistant Professor\
 **Phone:** 507-222-4578\
-**Email:** bdeewang@carleton.edu\
+**Email:** [bdeewang [at] carleton [dot] edu]{.em-addr data-u="bdeewang" data-d="carleton.edu"}\
 **Address:** One North College St., Northfield, MN 55057
+:::
 
-Information on this page is *heavily* inspired by [DZB's](https://dmzb.github.io/) [letter of recommendation information](https://dmzb.github.io/recommendations.html) page (that is, at the moment, it does not differ from his information at all).
+::: {.letters-cta}
+[**Still think I'm the right letter writer?** Let's talk about the above first:]{.fs-q} [Email me →](#){.btn .btn-accent .hl-btn .inline-btn .em-btn data-u="bdeewang" data-d="carleton.edu"}
+:::
+
+[*This page draws heavily on [David Zureick-Brown's letters of recommendation page](https://dmzb.github.io/recommendations.html) and [Claudio Gómez-Gonzáles's letters of recommendation page](https://cjgg.me/letters.html), which in turn borrows from [Chad Topaz](https://chadtopaz.com/) and the [Just Mathematics Collective](https://www.justmathematicscollective.net/).*]{.credit}
+
+```{=html}
+<script>
+  // The email address is stored in two pieces (data-u, data-d) and joined here, so simple
+  // spam bots reading the page don't find it. Without JavaScript the [at]/[dot] text shows.
+  document.querySelectorAll(".em-addr, .em-btn").forEach(function (el) {
+    var addr = el.dataset.u + "@" + el.dataset.d;
+    if (el.classList.contains("em-btn")) { el.href = "mailto:" + addr; el.removeAttribute("target"); return; }
+    var a = document.createElement("a"); a.href = "mailto:" + addr; a.textContent = addr;
+    el.textContent = ""; el.appendChild(a);
+  });
+</script>
+```

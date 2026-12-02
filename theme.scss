@@ -842,3 +842,27 @@ body.section-home { --accent: #{$resources}; --accent-dark: #{$resources-dark}; 
 
 // Thin line between Friends & Collaborators and the axioms
 body.section-home #quarto-content hr { border: 0; border-top: 1px solid $muted-color; opacity: 0.5; margin: 1.6rem 0; }
+
+// ---------------------------------------------------------------------------
+// Letter Writing page (letters.qmd)
+// ---------------------------------------------------------------------------
+#quarto-content h2.letters-title { font-size: 1.333rem; margin-bottom: 0.6rem; }   // "Letters of Recommendation"
+#quarto-content h3.l-sec { color: var(--accent); }                                    // section titles in the page colour
+.hl-green { background: rgba(157, 212, 156, 0.16); border-radius: 3px; padding: 0.05rem 0.3rem; }   // the question to ask
+
+// "Important: Industries for which I will not write recommendations": a plain grey, collapsible box
+div.callout.policy-box { border-left-color: $muted-color !important; }
+div.callout.policy-box .callout-header { background-color: rgba(255, 255, 255, 0.06) !important; }
+.warn-sym, .warn-word { color: $resources; }   // the home page amber
+.warn-sym { margin-right: 0.05rem; }
+
+// "For the Application Form" box: a little more space between the lines
+div.callout.contact-box .callout-body-container p { margin: 0; line-height: 1.95; }
+
+// "Still think I'm the right letter writer?" line with the Email me button
+#quarto-content > .letters-cta { margin: 0 0 1.6rem; }
+#quarto-content > .letters-cta p { margin: 0; }
+
+// Credit line at the bottom (same size as the quote on the home page)
+.credit { display: block; font-size: 0.94rem; color: $muted-color; border-top: 1px solid rgba(255, 255, 255, 0.12); padding-top: 0.9rem; }
+.credit a { color: $muted-color; }
