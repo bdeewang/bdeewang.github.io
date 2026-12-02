@@ -28,27 +28,34 @@ If you are weighing a decision like this, the Just Mathematics Collective's [car
 
 ### Choosing Your Letter Writers {.l-sec}
 
-**Consider whether I am the best person to write this letter for you.** Think about what the programme involves, and who has seen evidence of your interest, creativity or excellence that is relevant to it. Have our interactions been extensive enough that I can say more than "this person got a good grade in my class"? Letters that speak only to a grade can do more harm than good. Fortunately, at Carleton you have many chances to get to know your professors beyond test scores.
+**Consider whether I am the best person to write this letter for you.** Think about what the programme involves, and who has seen evidence of your interest, creativity or excellence that is relevant to it. Have our interactions been extensive enough that [I can say **more** than "this person got a good grade in my class"?]{.hl-green} Letters that speak only to a grade can do more harm than good. Fortunately, at Carleton you have many chances to get to know your professors beyond test scores.
 
-When you ask, it is both reasonable and advisable to ask directly: [“Will you write me a **strong** letter of recommendation?”]{.hl-green} **A weak letter can seriously hurt an application.** If we decide together that I am not the right writer, this is not a judgement of you or your abilities. It most likely means I haven't known you well enough yet to write a strong letter. For programmes that run every year, it can be worth applying the following year. In the meantime you can build those relationships: do outstanding work in courses, show your interest in class, come to office hours, and take the lead in group projects. I am always happy to talk about how.
+**When you ask, it is both reasonable and advisable to ask directly:** [“Will you write me a **strong** letter of recommendation?”]{.hl-green} A strong letter draws on our interactions, and the relationship built through them, to speak in specific detail to your interest, creativity or excellence; a weak letter says little beyond a grade, and can seriously hurt an application. If we decide together that I am not the right writer, this is not a judgement of you or your abilities. It most likely means I haven't known you well enough yet to write a strong letter. For programmes that run every year, it can be worth applying the following year. In the meantime you can build those relationships: do outstanding work in courses, show your interest in class, come to office hours, and take the lead in group projects. I am always happy to talk about how.
 
-### What to Send Me {.l-sec}
+**Finally, are you giving your letter writers as much notice as possible?** [Ideally, this is **at least a month**.]{.hl-green} I may be able to work with a shorter timeline, but I can't always promise to, and more time almost always makes for a stronger letter, so please ask as early as you can.
 
-A good letter is detailed and specific. I will write as many honest, positive things as I can, and the more I know, the more I can say. Once I have agreed, please send:
+::: {.letters-cta}
+[**Still think I'm the right letter writer?** I prefer to meet in person at least once before writing a letter, so let's talk before you send anything:]{.fs-q} [Email me to schedule a one-on-one →](#){.btn .btn-accent .hl-btn .inline-btn .em-btn data-u="bdeewang" data-d="carleton.edu"}
+:::
 
-- **Links to the instructions or prompt** for letter writers, with **deadlines**. Tell me if my letter's deadline is different from the rest of your application.
-- **How to submit**: e.g., by email to someone, an upload link you'll trigger, or a physical letter. Include any other special instructions.
-- **Your materials**: a résumé or CV, and **drafts** of your application essays or personal statements as soon as you have them. I can't write about something I don't know about.
-- **An unofficial copy of your transcript**, if you are an undergraduate.
-- **Your other letter writers**, with a sentence of context for each (e.g., "advised my honours thesis").
+### Preparing Your Materials {.l-sec}
 
-I strongly prefer **PDF or plain-text** documents. Please put **your name in the filename** of anything you send.
+A good letter is detailed and specific. I will write as many honest and positive things as I can, based on what I know of you and your work; the more I know, the more I can say.
 
-### Timeline and Reminders {.l-sec}
+If we have met and agreed that I will write a letter for you, please send me the following to help me write as detailed a letter as possible (not everything will apply to every programme, so send whatever you think will help me write about you):
 
-- Please give me **as much notice as possible, ideally at least a month.** I will try to accommodate shorter deadlines, but the letter is likely to be better with more time.
-- Keeping track of the deadline is your job. Please **email me reminders**, every week or so as deadlines approach. I won't forget, but this keeps your letter at the top of my list.
-- I will email you once I have submitted the letter. **If you haven't heard from me, assume it hasn't been sent, and nudge me.**
+- A link to **the prompt** letter writers are asked to address, and **when my letter is due**, especially if that date differs from your own.
+- **How my letter gets there**, whether that is an address to email it to, a portal that will send me an upload link, or a link from you. Check whether it goes in online or on paper by post, and flag anything out of the ordinary.
+- Your **résumé or CV**, and **drafts** of your essays, personal statements and anything else in your application, as soon as they exist. I can only write about what I know.
+- If you are an undergraduate, **your transcript**; an unofficial copy is fine.
+- The names of **your other letter writers**, with a line on how each knows you (e.g., "supervised my comps project").
+
+I very much prefer to receive everything as a **PDF or plain text**. A spreadsheet will do if you must, but PDF or plain text is far easier for me to work with. Please also put **your name in each filename**.
+
+### Reminders {.l-sec}
+
+- Keeping an eye on the deadline is up to you, though I have yet to miss one, so there's no need to worry. Please **send me reminder emails**, weekly to begin with and more often as the date approaches; they keep your letter near the top of my pile.
+- Once my letter is in, I'll **email you to confirm**. No confirmation means it hasn't gone yet, so please check in with me.
 - My colleagues and I write many letters each year. It's an important part of our job, and we want to do it well. A short **thank-you note** to your writers goes a long way.
 
 ::: {.callout-tip .contact-box}
@@ -61,10 +68,6 @@ I strongly prefer **PDF or plain-text** documents. Please put **your name in the
 **Phone:** 507-222-4578\
 **Email:** [bdeewang [at] carleton [dot] edu]{.em-addr data-u="bdeewang" data-d="carleton.edu"}\
 **Address:** One North College St., Northfield, MN 55057
-:::
-
-::: {.letters-cta}
-[**Still think I'm the right letter writer?** Let's talk about the above first:]{.fs-q} [Email me →](#){.btn .btn-accent .hl-btn .inline-btn .em-btn data-u="bdeewang" data-d="carleton.edu"}
 :::
 
 [*This page draws heavily on [David Zureick-Brown's letters of recommendation page](https://dmzb.github.io/recommendations.html) and [Claudio Gómez-Gonzáles's letters of recommendation page](https://cjgg.me/letters.html), which in turn borrows from [Chad Topaz](https://chadtopaz.com/) and the [Just Mathematics Collective](https://www.justmathematicscollective.net/).*]{.credit}

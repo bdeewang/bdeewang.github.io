@@ -848,7 +848,8 @@ body.section-home #quarto-content hr { border: 0; border-top: 1px solid $muted-c
 // ---------------------------------------------------------------------------
 #quarto-content h2.letters-title { font-size: 1.333rem; margin-bottom: 0.6rem; }   // "Letters of Recommendation"
 #quarto-content h3.l-sec { color: var(--accent); }                                    // section titles in the page colour
-.hl-green { background: rgba(157, 212, 156, 0.16); border-radius: 3px; padding: 0.05rem 0.3rem; }   // the question to ask
+.hl-green { background: rgba(157, 212, 156, 0.16); border-radius: 3px; padding: 0.05rem 0.3rem;   // key phrases
+             -webkit-box-decoration-break: clone; box-decoration-break: clone; }   // tidy when a highlight wraps
 
 // "Important: Industries for which I will not write recommendations": a plain grey, collapsible box
 div.callout.policy-box { border-left-color: $muted-color !important; }
@@ -859,9 +860,10 @@ div.callout.policy-box .callout-header { background-color: rgba(255, 255, 255, 0
 // "For the Application Form" box: a little more space between the lines
 div.callout.contact-box .callout-body-container p { margin: 0; line-height: 1.95; }
 
-// "Still think I'm the right letter writer?" line with the Email me button
-#quarto-content > .letters-cta { margin: 0 0 1.6rem; }
+// "Still think I'm the right letter writer?" line, with the Email button on its own line underneath
+#quarto-content > .letters-cta { margin: 1.2rem 0 1.8rem; }
 #quarto-content > .letters-cta p { margin: 0; }
+.letters-cta .inline-btn { margin-top: 0.6rem !important; }
 
 // Credit line at the bottom (same size as the quote on the home page)
 .credit { display: block; font-size: 0.94rem; color: $muted-color; border-top: 1px solid rgba(255, 255, 255, 0.12); padding-top: 0.9rem; }
