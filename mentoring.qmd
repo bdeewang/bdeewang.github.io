@@ -16,36 +16,36 @@ From 2020 to 2025, I mentored 20 reading projects with 14 students through the [
 - Elyas Gharavi, **Explicit Local Class Field Theory**, [Spring 2025]{.small}\
   [with Yahya Bashandy]{.small}
 - Ethan Jones, **Curves over Finite Fields**, [Spring 2025]{.small}
-- August Noe, **Frames and Stone Duality**, [Winter 2025]{.small}
+- August Noë, **Frames, Locales and Stone Duality**, [Winter 2025]{.small}
 - Chuck Naghise, **Topology of Surfaces**, [Winter 2025]{.small}\
   [with Mike Williams]{.small}
 - Ethan Jones, **Modular Forms**, [Fall 2024]{.small}
-- Nick Van Daele, **Geometric Group**, [Spring 2024]{.small}\
+- Nick Van Daele, **Geometric Group Theory**, [Fall 2024]{.small}\
   [with Yahya Bashandy]{.small}
 - Ethan Jones, **Primes of the Form x^2^ + ny^2^**, [Spring 2024]{.small}
-- August Noe, **Period Numbers and Contour Integrals**, [Spring 2024]{.small}
+- August Noë, **Period Numbers and Contour Integrals**, [Spring 2024]{.small}
 - Chloe Watson, **Seifert Surfaces & Genus of Knots**, [Winter - Spring 2024]{.small}
 - Yahya Bashandy, **Derived Functors & Kan Extensions**, [Winter 2024]{.small}\
   [with David Rubinstein]{.small}
-- August Noe, **Model Theory and Applications**, [Fall 2023]{.small}
-- Yahya Bashandy, **Group Cohomology & Hilbert's 90**, [Fall 2023]{.small}\
+- August Noë, **Introduction to Model Theory and Applications**, [Fall 2023]{.small}
+- Yahya Bashandy, **Group Cohomology & Hilbert's Theorem 90**, [Fall 2023]{.small}\
   [with David Rubinstein]{.small}
 - Morea Lee, **Kummer Theory**, [Spring 2023]{.small}
 - Brooke Zhang, **Combinatorial Designs**, [Fall 2022]{.small}
-- Kenneth Gee, **The Lambek Correspondance**, [Summer - Fall 2022]{.small}\
+- Kenneth Gee, **The Lambek Correspondence**, [Summer - Fall 2022]{.small}\
   [with David Rubinstein]{.small}
-- Miles Mitchell, **Affine Algebraic Groups**, [Spring 2022]{.small}
-- Morea Lee, **Galois Theory of Number Fields**, [Winter 2022]{.small}
-- Yijia Sun, **Error Correction Codes**, [Fall 2021]{.small}
+- Miles Mitchell, **Affine Algebraic Groups and Hopf Algebras**, [Spring 2022]{.small}
+- Morea Lee, **Galois Theory over Q**, [Winter 2022]{.small}
+- Yijia Sun, **Linear Error Correction Codes**, [Fall 2021]{.small}
 - Anna Yoon, **Elliptic Curve Cryptography**, [Winter 2020]{.small}
 
 ## **[Twoples](https://sites.google.com/view/twoples/home)**
 
-- Lillian Frey, **Linear Codes**, [Sep - Dec 2022]{.small}\
+- Lillian Frey, **Introduction to Coding Theory: Linear Codes**, [Sep - Dec 2022]{.small}\
   [Binghamton University]{.small}
-- Lalit Sharma, **Class Groups**, [Feb - May 2022]{.small}\
+- Lalit Sharma, **Number Theory of Number Fields: Class Groups**, [Jan - Apr 2022]{.small}\
   [University of Delhi]{.small}
-- Bowen Li, **Category Theory**, [Feb - May 2022]{.small}\
+- Bowen Li, **Journey through Category Theory**, [Jan - Apr 2022]{.small}\
   [Carleton College]{.small}
-- Lalit Sharma, **Varieties**, [Sep - Dec 2021]{.small}\
+- Lalit Sharma, **Introduction to Algebraic Geometry: Varieties**, [Sep - Dec 2021]{.small}\
   [University of Delhi]{.small}

@@ -34,6 +34,10 @@ Throughout my academic journey, I've discovered that mathematics becomes most me
 
 - **Problem Solving Seminar** [Current]{.current-badge}\
   [Co-organiser · Carleton College · 2026–⁠27]{.entry-meta}
+- **Independent Comps Committee**\
+  [Member · Carleton College · Fall 2026]{.entry-meta}
+- **Intra-departmental AI Workshop**\
+  [Co-facilitator · Carleton College · Summer 2026]{.entry-meta}
 - **PORTALS**, the intra-departmental seminar on research and pedagogy\
   [Co-organiser · Carleton College · 2025–⁠26]{.entry-meta}
 
@@ -43,6 +47,8 @@ Throughout my academic journey, I've discovered that mathematics becomes most me
   [Mathematics Department · UC Santa Cruz · 2022–⁠2025]{.entry-meta}
 - **Peer Support Program** for first-year graduate students\
   [Co-founder and co-organiser · UC Santa Cruz · 2021–⁠2025]{.entry-meta}
+- **Math Summit**\
+  [Graduate student member, organising committee · UC Santa Cruz · 2023, 2024]{.entry-meta}
 - **Prelim Study Sessions**\
   [Study leader in Algebra, Analysis and Geometry · UC Santa Cruz · 2022–⁠2025]{.entry-meta}
 - **Mathematics Department DEI Committee**\
@@ -77,8 +83,14 @@ Throughout my academic journey, I've discovered that mathematics becomes most me
 ::: {.side-content}
 - **[Experiences in Mathematics](https://sites.google.com/ucsc.edu/experiencesinmath/)** [Current]{.current-badge}\
   [Co-organiser · UC Santa Cruz · Spring 2024 –]{.entry-meta}
+- **National Math Stars**, *Frontiers of STEM: Geometry* career panel\
+  [Presenter and panelist · Feb 2026]{.entry-meta}
 - **[Project for Inmate Education (PIE)](https://www.physics.ucsc.edu/news-events/community-programs/index.html)**\
   [Co-director · Santa Cruz Main Jail · 2023–⁠2025]{.entry-meta}
+- **Expanding Your Horizons**\
+  [Co-session leader, *Secret Agents: Crack the Code, Save the World!* · Hartnell College · Dec 2024]{.entry-meta}
+- **COSMOS**, the California State Summer School for Mathematics and Science\
+  [Course assistant and co-developer, Number Theory · UC Santa Cruz · Jul–Aug 2024]{.entry-meta}
 - **[Math Student Circle](https://www.xacademy.org/math)**\
   [Instructor (Cryptography, Eulerian Circuits, Four Colour Theorem) · Cabrillo College, Santa Cruz]{.entry-meta}
 - **[Math Teachers’ Circle](https://people.ucsc.edu/~pmorale5/mtc/)**\

@@ -10,3 +10,12 @@ body-classes: section-writing
   [*based on lectures by Vaibhav Sutrave, David Rubinstein, and Deewang Bhamidipati*]{.small}\
   [UC Santa Cruz, Winter 2022 (problem sessions, Spring 2022)]{.small}\
   [Lecture Notes](documents/notes/CategoryTheory_Notes_W22_Bhamidipati-Rubinstein-Sutrave.pdf){.btn .btn-accent}
+
+## Blog Posts
+
+*Learning Through the Ranks*, a graduate student blog on the MAA's Math Values
+
+- **[Supporting Mathematics Graduate Students: A Call for Departmental Leadership](https://maa.org/math-values/supporting-mathematics-graduate-students-a-call-for-departmental-leadership/)**\
+  [MAA Math Values, Nov 2024]{.small}
+- **[Graduate Student Mentorship](https://maa.org/math-values/graduate-student-mentorship/)**\
+  [MAA Math Values, Dec 2023]{.small}
