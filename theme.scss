@@ -789,3 +789,56 @@ a.tab-ref, .entry-meta a.tab-ref {
 .axiom-quote { font-size: 0.94rem; margin: 0.8rem 0 1rem; }
 .axiom-quote p { display: flow-root; margin: 0; }
 .axiom-quote .aq-sig { float: right; margin-left: 1.5em; font-style: normal; }
+
+// ---------------------------------------------------------------------------
+// Home page (index.qmd): the old Writing yellow, a "Currently" box, a "For Students" line
+// ---------------------------------------------------------------------------
+body.section-home { --accent: #{$resources}; --accent-dark: #{$resources-dark}; }
+.hp-label { font-weight: 700; color: var(--accent); }   // "For Students.", "Friends & Collaborators.", "Axiom 1."
+
+// "Currently" box: title, then rows of  label | one item per line
+#quarto-content > .now-box {
+  background: $box-bg;
+  border-left: 4px solid var(--accent);
+  border-radius: 4px;
+  padding: 0.9rem 1.2rem 1.1rem !important;
+  margin: 1.4rem 0 2.2rem !important;
+}
+.now-box > p:has(> .now-title) { margin: 0 0 0.9rem !important; line-height: 1.2; }   // title centred above the first line
+.now-title { display: block; font-weight: 700; color: var(--accent); }
+.now-row {
+  display: grid;
+  grid-template-columns: 7.5rem 1fr;
+  column-gap: 1.2rem;
+  align-items: start;
+  padding: 0.55rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+.now-row:last-child { padding-bottom: 0; }
+.now-row > p { margin: 0 !important; padding: 0 !important; }
+.now-label {
+  display: block;
+  padding-top: 0.15rem;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: $muted-color;
+}
+.now-label .lbl-2 { display: block; }                    // "Service &" / "Development" on two lines
+.now-body p { margin: 0 0 0.15rem !important; padding: 0 !important; }
+.now-body p:last-child { margin-bottom: 0 !important; }
+.now-body .current-badge { margin-left: 0.5rem; white-space: nowrap; }
+@media (max-width: 767.98px) {                         // narrow screens: label on top of its items
+  .now-row { grid-template-columns: 1fr; row-gap: 0.25rem; }
+  .now-label .lbl-2 { display: inline; }
+}
+
+// "For Students." line with the Letters button; same space below as above
+#quarto-content > .for-students { margin: 0 0 2.2rem; }
+#quarto-content > .for-students p { margin: 0; }
+.fs-q { margin-right: 0.5rem; }
+.inline-btn { margin: 0 !important; vertical-align: baseline; }
+@media (max-width: 575.98px) { .inline-btn { margin-top: 0.625rem !important; } }   // phones: button on its own line
+
+// Thin line between Friends & Collaborators and the axioms
+body.section-home #quarto-content hr { border: 0; border-top: 1px solid $muted-color; opacity: 0.5; margin: 1.6rem 0; }

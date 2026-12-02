@@ -1,5 +1,6 @@
 ---
 pagetitle: "Deewang Bhamidipati"
+body-classes: section-home
 ---
 
 <!-- Photo (click to switch) with the CV button underneath; the text below wraps around it.
@@ -12,23 +13,73 @@ pagetitle: "Deewang Bhamidipati"
 
 Hello, this is Deewang (*[pronunciation](documents/pronunciation/pronunciationblurb.pdf)*)! I am a [Visiting Assistant Professor](https://go.carleton.edu/bdeewang) of Mathematics at [Carleton College](https://www.carleton.edu/math/).
 
-My research interests lie in arithmetic geometry and algebraic number theory. My research interests also lie in undergraduate and graduate mathematics education. I am passionate about mathematics pedagogy, and communicating mathematics to a general audience.
+My research interests, broadly speaking, lie in arithmetic geometry and algebraic number theory; I also maintain an active interest in undergraduate and graduate mathematics education. I am passionate about mathematics pedagogy, and communicating mathematics to a general audience.
 
 I obtained my Ph.D. in Mathematics from UC Santa Cruz in California under [Martin Weissman](http://martyweissman.com/), where I received a [full-year Dissertation-Year Fellowship](https://math.ucsc.edu/newsposts/2024/09/two-dissertation-year-fellowships/). I obtained my M.S. in Mathematics from the HSE University in Moscow, where I wrote my master's thesis under [Vadim Vologodsky](https://www.mathematics.utoronto.ca/people/directories/all-faculty/vadim-vologodsky); and I obtained my B.S. in Mathematics, with a specialisation in applied algebra, from Shiv Nadar University in Delhi NCR.
 
-I am a member of the Silver '26 cohort of [Project NExT](https://maa.org/maa-project-next/). I received a [Curricular Innovation Grant](https://www.carleton.edu/news/stories/curricular-innovation-grants-2026/) at Carleton College to develop a course on Error-correcting Codes for the Winter 2027 term.
-
 Email's the best way to get in touch: `bdeewang "at" carleton "dot" edu`
 
-**Friends & Collaborators.**\
+<!-- "Currently" box: one row per area. Each row: label, then one item per line.
+     Update the items each term; keep "Upcoming" to the next one or two things. -->
+:::: {.now-box}
+[Currently · Winter 2027]{.now-title}
+
+::: {.now-row}
+[Teaching]{.now-label}
+
+::: {.now-body}
+MATH 210 *Calculus 3*
+
+MATH 295 *Error-correcting Codes*, a new course developed with a [Curricular Innovation Grant](https://www.carleton.edu/news/stories/curricular-innovation-grants-2026/)
+:::
+:::
+
+::: {.now-row}
+[Research]{.now-label}
+
+::: {.now-body}
+*Ekedahl–Oort strata with a superspecial factor in unitary Shimura varieties* [New!]{.current-badge}
+
+[arXiv:2610.22036](https://arxiv.org/abs/2610.22036)
+:::
+:::
+
+::: {.now-row}
+[Service & [Development]{.lbl-2}]{.now-label}
+
+::: {.now-body}
+[Project NExT](https://maa.org/maa-project-next/) Fellow, Silver '26 cohort
+
+Co-organising [Experiences in Mathematics](https://sites.google.com/ucsc.edu/experiencesinmath/)
+
+Co-organising the Problem Solving Seminar at Carleton
+:::
+:::
+
+::: {.now-row}
+[Upcoming]{.now-label}
+
+::: {.now-body}
+Speaking at the Joint Mathematics Meetings in Chicago (Jan 12 & 14)
+:::
+:::
+::::
+
+::: {.for-students}
+[For Students.]{.hp-label} [Thinking of asking me for a letter?]{.fs-q} [Letters of Recommendation →](letters.qmd){.btn .btn-accent .hl-btn .inline-btn}
+:::
+
+[Friends & Collaborators.]{.hp-label}\
 [Niven Achenjang](https://people.math.harvard.edu/~achenjang/), [Sophie Aiken](https://www.msudenver.edu/faculty-staff/sophie-aiken/), [Malachi Alexander](https://malachialexander.com/), [Emerald Andrews](https://www.washcoll.edu/people_departments/faculty/estacy2.php), [Santiago Arango-Pineros](https://sarangop1728.github.io/), [Maria Fox](https://sites.google.com/view/mariafox/), [Heidi Goodson](https://sites.google.com/site/heidigoodson/), [Steven Groen](https://sites.google.com/view/stevengroen), [Jennifer Guerrero](https://sites.google.com/view/jennifer-s-guerrero/), [Aashraya Jha](https://sites.google.com/view/aashrayajha/home), [Caleb Ji](https://math.columbia.edu/~calebji/), [Rose Lopez](https://math.berkeley.edu/people/grad/rose-lopez), [Nariel Monteiro](https://www.narielmonteiro.com/), [Sandra Nair](https://sites.google.com/view/sandra-nair), [Ryan Pugh](https://foothill.edu/math/directory.html), [David Rubinstein](https://drubinstein.com/), [Soumya Sankar](https://sites.google.com/site/soumya3sankar/)
+
+---
 
 I subscribe to the following ([updated](https://fardila.com/#:~:text=Axiom%201.%20Mathematical,dignity%20and%20respect.)) axioms by [Federico Ardila Mantilla](https://fardila.com/), which first appeared [here](http://www.ams.org/publications/journals/notices/201610/rnoti-p1164.pdf):
 
-- **Axiom 1.** Mathematical potential is equally present in different groups, irrespective of geographic, demographic, and economic boundaries.
-- **Axiom 2.** Everyone can have joyful, meaningful, and empowering mathematical experiences.
-- **Axiom 3.** Mathematics is a powerful, malleable tool that can be shaped and used differently by various communities to serve their needs.
-- **Axiom 4.** Every student deserves to be treated with dignity and respect.
+- [Axiom 1.]{.hp-label} Mathematical potential is equally present in different groups, irrespective of geographic, demographic, and economic boundaries.
+- [Axiom 2.]{.hp-label} Everyone can have joyful, meaningful, and empowering mathematical experiences.
+- [Axiom 3.]{.hp-label} Mathematics is a powerful, malleable tool that can be shaped and used differently by various communities to serve their needs.
+- [Axiom 4.]{.hp-label} Every student deserves to be treated with dignity and respect.
 
 ::: {.axiom-quote}
 *These statements should not sound revolutionary, and considering the current practices of the mathematical society, they are a pressing call to action.* [— Prof. Ardila Mantilla]{.aq-sig}
