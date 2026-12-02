@@ -11,11 +11,11 @@ body-classes: section-home
 [Curriculum Vitae](documents/cv/DeewangBhamidipati_CV.pdf){.btn .btn-sm}
 :::
 
-Hello, this is Deewang (*[pronunciation](documents/pronunciation/pronunciationblurb.pdf)*)! I am a [Visiting Assistant Professor](https://go.carleton.edu/bdeewang) of Mathematics at [Carleton College](https://www.carleton.edu/math/).
+Hello, this is **Deewang** (*[pronunciation](documents/pronunciation/pronunciationblurb.pdf)*)! I am a **[Visiting Assistant Professor](https://go.carleton.edu/bdeewang)** of Mathematics at **[Carleton College](https://www.carleton.edu/math/)**.
 
 My research interests, broadly speaking, lie in arithmetic geometry and algebraic number theory; I also maintain an active interest in undergraduate and graduate mathematics education. I am passionate about mathematics pedagogy, and communicating mathematics to a general audience.
 
-I obtained my Ph.D. in Mathematics from UC Santa Cruz in California under [Martin Weissman](http://martyweissman.com/), where I received a [full-year Dissertation-Year Fellowship](https://math.ucsc.edu/newsposts/2024/09/two-dissertation-year-fellowships/). I obtained my M.S. in Mathematics from the HSE University in Moscow, where I wrote my master's thesis under [Vadim Vologodsky](https://www.mathematics.utoronto.ca/people/directories/all-faculty/vadim-vologodsky); and I obtained my B.S. in Mathematics, with a specialisation in applied algebra, from Shiv Nadar University in Delhi NCR.
+I received my Ph.D. in Mathematics from UC Santa Cruz in California under [Martin Weissman](http://martyweissman.com/), where, in my final year, I was awarded a [full-year Dissertation-Year Fellowship](https://math.ucsc.edu/newsposts/2024/09/two-dissertation-year-fellowships/). I completed my M.S. in Mathematics at the HSE University in Moscow, where I wrote my master's thesis under [Vadim Vologodsky](https://www.mathematics.utoronto.ca/people/directories/all-faculty/vadim-vologodsky), and my B.S. in Mathematics, with a specialisation in applied algebra, at Shiv Nadar University in Delhi NCR.
 
 Email's the best way to get in touch: `bdeewang "at" carleton "dot" edu`
 
