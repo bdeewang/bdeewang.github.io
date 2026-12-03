@@ -141,7 +141,7 @@ Conferences, workshops and seminars I have attended or spoken at, in reverse chr
 ## Talks
 
 ::: {.talks}
-[Research Talks]{.year-head}
+[Research Talks [(slides available upon request)]{.head-note}]{.year-head}
 
 ::: {.talk-group}
 [A *p*-adic analytic Brauer group]{.talk-title} [5 talks]{.talk-count}
@@ -289,7 +289,7 @@ Conferences, workshops and seminars I have attended or spoken at, in reverse chr
 
 :::
 
-[Undergraduate Talks]{.year-head .talks-gap}
+[Undergraduate Talks [(slides available upon request)]{.head-note}]{.year-head .talks-gap}
 
 ::: {.talk-group}
 [Introducing Moduli Spaces]{.talk-title} [3 talks]{.talk-count}

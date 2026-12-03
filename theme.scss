@@ -879,6 +879,7 @@ div.callout.contact-box .callout-body-container p { margin: 0; line-height: 1.95
 .talks p:has(> .talk-title) { margin: 0 0 0.25rem !important; }
 .talks .talk-title { display: inline; font-weight: 700; }
 .talks .talk-count { margin-left: 0.5rem; font-size: 0.85rem; color: $muted-color; }   // "5 talks"
+.talks .year-head .head-note { margin-left: 0.5rem; font-size: 0.85rem; font-weight: 400; color: $muted-color; }   // "(slides available upon request)"
 .talks .talk-row p { margin: 0 0 0.15rem !important; position: relative; padding-left: 6.2rem; }
 .talks .tr-date { position: absolute; left: 0; top: 0.1rem; color: $muted-color; font-size: 0.9rem; }
 .talks details.talk-more { margin: 0.1rem 0 0; }
