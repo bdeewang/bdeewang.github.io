@@ -7,7 +7,7 @@ body-classes: section-research
 <!--
 ::: {.callout-important}
 ## Travel
-You can view my [travel schedule for upcoming talks and events here](travel.qmd).
+You can view my [travel schedule for upcoming talks and events here](talks.qmd).
 :::
 -->
 

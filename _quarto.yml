@@ -22,8 +22,8 @@ website:
         menu:
           - text: Articles
             href: research.qmd
-          - text: Travel & Talks
-            href: travel.qmd
+          - text: Talks & Travel
+            href: talks.qmd
       - text: Teaching
         href: teaching.qmd
       - text: Service

@@ -41,8 +41,9 @@ Throughout my academic journey, I've discovered that mathematics becomes most me
 - **PORTALS**, the intra-departmental seminar on research and pedagogy\
   [Co-organiser · Carleton College · 2025–⁠26]{.entry-meta}
 
-### UC Santa Cruz
+### [UC Santa Cruz](#dept-ucsc){.h3-toggle data-bs-toggle="collapse" data-bs-target="#dept-ucsc" role="button" aria-expanded="false"}
 
+::: {#dept-ucsc .collapse}
 - **Head TA** (now Teaching Support and Administrative Coordinator)\
   [Mathematics Department · UC Santa Cruz · 2022–⁠2025]{.entry-meta}
 - **Peer Support Program** for first-year graduate students\
@@ -55,6 +56,8 @@ Throughout my academic journey, I've discovered that mathematics becomes most me
   [Founding graduate student representative · UC Santa Cruz · 2020–⁠2022]{.entry-meta}
 - **GSI Support sessions** during COVID\
   [Host · UC Santa Cruz · Feb–Aug 2021]{.entry-meta}
+:::
+
 :::
 ::::
 

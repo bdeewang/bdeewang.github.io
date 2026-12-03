@@ -665,8 +665,8 @@ a.menu-ref, .entry-meta a.menu-ref {
   text-transform: uppercase;
   letter-spacing: 0.07em;
   color: $muted-color;
-  text-decoration: underline;
-  &:hover { color: $link-hover-color; }
+  text-decoration: none;
+  &:hover { color: $link-hover-color; }   // highlights like a link on hover, no underline
 }
 
 // Reading groups list: term in grey after the title
@@ -741,8 +741,8 @@ p:has(> .tab-title) { margin-bottom: 0.7rem; }
 // A link to a tab in running text, styled like the tab: e.g. "also listed under TA & TUTORING"
 a.tab-ref, .entry-meta a.tab-ref {
   font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em;
-  color: $muted-color; text-decoration: underline;
-  &:hover { color: var(--accent); }
+  color: $muted-color !important; text-decoration: none;
+  &:hover { color: $link-hover-color !important; }   // highlights like a link on hover, no underline
 }
 #quarto-content .panel-tabset p:has(> .tab-title) + section > h3:first-child { margin-top: 0 !important; }
 #quarto-content .panel-tabset p:has(> .tab-title):not(:first-child) { margin-top: 2rem; }   // a second title inside a tab, e.g. "Tutor"
@@ -882,6 +882,19 @@ div.callout.contact-box .callout-body-container p { margin: 0; line-height: 1.95
 .talks .year-head .head-note { margin-left: 0.5rem; font-size: 0.85rem; font-weight: 400; color: $muted-color; }   // "(slides available upon request)"
 .talks .talk-row p { margin: 0 0 0.15rem !important; position: relative; padding-left: 6.2rem; }
 .talks .tr-date { position: absolute; left: 0; top: 0.1rem; color: $muted-color; font-size: 0.9rem; }
+// "Show N earlier": a Bootstrap collapse, so it slides open like the abstracts
+.talks .talk-more-toggle {
+  display: inline-block; margin: 0.1rem 0 0 6.2rem; font-size: 0.85rem;
+  color: $muted-color; text-decoration: none;
+  &:hover { color: $link-hover-color; }
+}
+.talks .talk-more-toggle::before { content: "▸"; display: inline-block; margin-right: 0.35em; transition: transform 0.2s; }
+.talks .talk-more-toggle[aria-expanded="true"]::before { transform: rotate(90deg); }
+.talks .talk-more-toggle .s-hide,
+.talks .talk-more-toggle[aria-expanded="true"] .s-show { display: none; }
+.talks .talk-more-toggle[aria-expanded="true"] .s-hide { display: inline; }
+.talks .talk-more-rows { padding-top: 0.15rem; }
+.talks p:has(> .talk-more-toggle) { margin: 0; }
 .talks details.talk-more { margin: 0.1rem 0 0; }
 .talks details.talk-more > summary {
   padding-left: 6.2rem; font-size: 0.85rem; color: $muted-color !important; font-weight: 400 !important;
@@ -911,14 +924,14 @@ div.callout.contact-box .callout-body-container p { margin: 0; line-height: 1.95
 .pub-meta a { color: var(--accent); }
 @media (max-width: 575.98px) { .pub-row { grid-template-columns: 1fr; } }   // phones: year above the title
 
-// "Reveal" pills: a soft pill in the page colour with an arrow that turns down when open.
-// Used for Abstract (Articles) and View (Service reading groups).
+// "Reveal" pills: a transparent pill with white text and a thin white border, and an arrow that
+// turns down when open. Used for Abstract (Articles) and View (Service reading groups).
 .abs-link {
   display: inline-block; padding: 0 0.6rem; border-radius: 999px;
-  font-size: 0.85rem; line-height: 1.6; text-decoration: none !important;
-  color: var(--accent) !important;
-  background: color-mix(in srgb, var(--accent) 16%, transparent);
-  &:hover { background: color-mix(in srgb, var(--accent) 26%, transparent); }
+  font-size: 0.85rem; line-height: 1.5; text-decoration: none !important;
+  color: $body-color !important; background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  &:hover { border-color: rgba(255, 255, 255, 0.9); }   // brightens slightly; no yellow
 }
 .abs-link::before,
 .entry-meta .abstract-toggle::before { content: "▸"; display: inline-block; margin-right: 0.35em; transition: transform 0.2s; }
@@ -926,11 +939,11 @@ div.callout.contact-box .callout-body-container p { margin: 0; line-height: 1.95
 .entry-meta .abstract-toggle[aria-expanded="true"]::before { transform: rotate(90deg); }
 .entry-meta .abstract-toggle.btn {
   border-radius: 999px !important;
-  --bs-btn-color: var(--accent) !important; --bs-btn-hover-color: var(--accent) !important; --bs-btn-active-color: var(--accent) !important;
-  --bs-btn-border-color: transparent !important; --bs-btn-hover-border-color: transparent !important; --bs-btn-active-border-color: transparent !important;
-  --bs-btn-bg: color-mix(in srgb, var(--accent) 16%, transparent) !important;
-  --bs-btn-hover-bg: color-mix(in srgb, var(--accent) 26%, transparent) !important;
-  --bs-btn-active-bg: color-mix(in srgb, var(--accent) 26%, transparent) !important;
+  --bs-btn-color: #{$body-color} !important; --bs-btn-hover-color: #{$body-color} !important; --bs-btn-active-color: #{$body-color} !important;
+  --bs-btn-bg: transparent !important; --bs-btn-hover-bg: transparent !important; --bs-btn-active-bg: transparent !important;
+  --bs-btn-border-color: rgba(255, 255, 255, 0.55) !important;
+  --bs-btn-hover-border-color: rgba(255, 255, 255, 0.9) !important;
+  --bs-btn-active-border-color: rgba(255, 255, 255, 0.9) !important;
 }
 .entry-meta .abstract-toggle::after { content: none !important; }   // no ▾ after "View"
 
@@ -957,3 +970,9 @@ body.section-teaching .upnote { color: $muted-color; }   // unlinked "syllabus",
   body.section-teaching .two-col .talks .tr-date { position: absolute !important; display: inline !important; }
 }
 body.section-teaching .course-code { margin-left: 0.5rem; font-size: 0.85rem; color: $muted-color; }   // "MATH 288A" after a course name (TA & Tutoring)
+@media (max-width: 575.98px) { .talks .talk-more-toggle { margin-left: 0; } }
+
+// Service › Departmental: "▸ UC Santa Cruz" heading that slides its list open
+#quarto-content h3 a.h3-toggle { color: inherit; font-weight: inherit; text-decoration: none; }
+#quarto-content h3 a.h3-toggle::before { content: "▸"; display: inline-block; margin-right: 0.4em; font-size: 0.85em; transition: transform 0.2s; }
+#quarto-content h3 a.h3-toggle[aria-expanded="true"]::before { transform: rotate(90deg); }
