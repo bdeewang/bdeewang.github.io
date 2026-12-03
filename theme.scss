@@ -895,3 +895,39 @@ div.callout.contact-box .callout-body-container p { margin: 0; line-height: 1.95
   .talks .tr-date { position: static; display: block; }
   .talks details.talk-more > summary { padding-left: 0; }
 }
+
+// ---------------------------------------------------------------------------
+// Articles page (research.qmd): a year column, then title, co-authors and a links line
+// ---------------------------------------------------------------------------
+#quarto-content h2.pubs-h { margin-top: 1.6rem; }
+.pub-row { display: grid; grid-template-columns: 4rem 1fr; column-gap: 1rem; margin-bottom: 1.1rem; }
+.pub-row > p { margin: 0; }
+.pub-year { display: block; padding-top: 0.1rem; font-size: 0.95rem; color: $muted-color; }
+.pub-body p { margin: 0; }
+.pub-auth { font-size: 0.9rem; color: $muted-color; }   // "with …"
+.pub-meta { font-size: 0.9rem; }                         // journal · arXiv · DOI · Abstract
+.pub-meta a { color: var(--accent); }
+@media (max-width: 575.98px) { .pub-row { grid-template-columns: 1fr; } }   // phones: year above the title
+
+// "Reveal" pills: a soft pill in the page colour with an arrow that turns down when open.
+// Used for Abstract (Articles) and View (Service reading groups).
+.abs-link {
+  display: inline-block; padding: 0 0.6rem; border-radius: 999px;
+  font-size: 0.85rem; line-height: 1.6; text-decoration: none !important;
+  color: var(--accent) !important;
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+  &:hover { background: color-mix(in srgb, var(--accent) 26%, transparent); }
+}
+.abs-link::before,
+.entry-meta .abstract-toggle::before { content: "▸"; display: inline-block; margin-right: 0.35em; transition: transform 0.2s; }
+.abs-link[aria-expanded="true"]::before,
+.entry-meta .abstract-toggle[aria-expanded="true"]::before { transform: rotate(90deg); }
+.entry-meta .abstract-toggle.btn {
+  border-radius: 999px !important;
+  --bs-btn-color: var(--accent) !important; --bs-btn-hover-color: var(--accent) !important; --bs-btn-active-color: var(--accent) !important;
+  --bs-btn-border-color: transparent !important; --bs-btn-hover-border-color: transparent !important; --bs-btn-active-border-color: transparent !important;
+  --bs-btn-bg: color-mix(in srgb, var(--accent) 16%, transparent) !important;
+  --bs-btn-hover-bg: color-mix(in srgb, var(--accent) 26%, transparent) !important;
+  --bs-btn-active-bg: color-mix(in srgb, var(--accent) 26%, transparent) !important;
+}
+.entry-meta .abstract-toggle::after { content: none !important; }   // no ▾ after "View"

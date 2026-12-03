@@ -174,7 +174,7 @@ Conferences, workshops and seminars I have attended or spoken at, in reverse chr
 :::
 
 ::: {.talk-group}
-[Analogs of Traverso's Isogeny Conjecture for Supersingular Unitary *p*-Divisible Groups]{.talk-title}
+[Analogs of Traverso's Isogeny Conjecture for Supersingular Unitary *p*-Divisible Groups]{.talk-title} [1 talk]{.talk-count}
 
 ::: {.talk-row}
 [Jan 2027]{.tr-date} [AWM Special Session on Arithmetic Geometry & Algebraic Groups, Joint Mathematics Meetings [Upcoming]{.current-badge}]{.tr-venue}
@@ -183,7 +183,7 @@ Conferences, workshops and seminars I have attended or spoken at, in reverse chr
 :::
 
 ::: {.talk-group}
-[Indecomposable Ekedahl–Oort strata in unitary Shimura varieties]{.talk-title}
+[Indecomposable Ekedahl–Oort strata in unitary Shimura varieties]{.talk-title} [1 talk]{.talk-count}
 
 ::: {.talk-row}
 [Jan 2027]{.tr-date} [USTARS at JMM: A Special Session on Algebra and Topology, Joint Mathematics Meetings [Upcoming]{.current-badge}]{.tr-venue}
@@ -192,7 +192,7 @@ Conferences, workshops and seminars I have attended or spoken at, in reverse chr
 :::
 
 ::: {.talk-group}
-[*p*-torsion invariants of Abelian Varieties over finite fields]{.talk-title}
+[*p*-torsion invariants of Abelian Varieties over finite fields]{.talk-title} [1 talk]{.talk-count}
 
 ::: {.talk-row}
 [May 2025]{.tr-date} [Special Session on Topics in Number Theory and Arithmetic Geometry, AMS Spring Western Sectional Meeting]{.tr-venue}
@@ -281,7 +281,7 @@ Conferences, workshops and seminars I have attended or spoken at, in reverse chr
 :::
 
 ::: {.talk-group}
-[The Brauer group of stacky 𝒴₀(2)]{.talk-title}
+[The Brauer group of stacky 𝒴₀(2)]{.talk-title} [1 talk]{.talk-count}
 
 ::: {.talk-row}
 [May 2024]{.tr-date} [AMS Contributed Paper Session, AMS Spring Western Sectional Meeting]{.tr-venue}
@@ -309,7 +309,7 @@ Conferences, workshops and seminars I have attended or spoken at, in reverse chr
 :::
 
 ::: {.talk-group}
-[Rational Triangles and Algebraic Curves]{.talk-title}
+[Rational Triangles and Algebraic Curves]{.talk-title} [1 talk]{.talk-count}
 
 ::: {.talk-row}
 [Apr 2025]{.tr-date} [Carleton College]{.tr-venue}
