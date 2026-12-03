@@ -5,6 +5,8 @@ body-classes: section-research
 ---
 
 <!-- Two tabs: each "## " line below starts a tab (## Travel, ## Talks); don't remove them.
+     In Talks: each talk title once, newest first, then one ::: {.talk-row} per venue. In Research Talks,
+     venues after the first two go inside <details class="talk-more"> with a summary like "3 earlier".
      In Travel: newest first. The current academic year is a [2026-27]{.year-head} line;
      past years are fold-open <details> blocks. -->
 
@@ -138,6 +140,183 @@ Conferences, workshops and seminars I have attended or spoken at, in reverse chr
 
 ## Talks
 
-Will be updated soon.
+::: {.talks}
+[Research Talks]{.year-head}
+
+::: {.talk-group}
+[A *p*-adic analytic Brauer group]{.talk-title} [5 talks]{.talk-count}
+
+::: {.talk-row}
+[Feb 2027]{.tr-date} [Five College Number Theory Seminar, Amherst College [Upcoming]{.current-badge}]{.tr-venue}
+:::
+
+::: {.talk-row}
+[Jan 2025]{.tr-date} [Special Session on Rethinking Number Theory, Joint Mathematics Meetings]{.tr-venue}
+:::
+
+<details class="talk-more">
+<summary>3 earlier</summary>
+
+::: {.talk-row}
+[Oct 2024]{.tr-date} [AMS Contributed Paper Session, AMS Fall Western Sectional Meeting]{.tr-venue}
+:::
+
+::: {.talk-row}
+[Jan 2024]{.tr-date} [AMS Contributed Paper Session on Number Theory and Related Topics, Joint Mathematics Meetings]{.tr-venue}
+:::
+
+::: {.talk-row}
+[Oct 2023]{.tr-date} [Special Session on Rethinking Number Theory, AWM Research Symposium]{.tr-venue}
+:::
+
+</details>
+
+:::
+
+::: {.talk-group}
+[Analogs of Traverso's Isogeny Conjecture for Supersingular Unitary *p*-Divisible Groups]{.talk-title}
+
+::: {.talk-row}
+[Jan 2027]{.tr-date} [AWM Special Session on Arithmetic Geometry & Algebraic Groups, Joint Mathematics Meetings [Upcoming]{.current-badge}]{.tr-venue}
+:::
+
+:::
+
+::: {.talk-group}
+[Indecomposable Ekedahl–Oort strata in unitary Shimura varieties]{.talk-title}
+
+::: {.talk-row}
+[Jan 2027]{.tr-date} [USTARS at JMM: A Special Session on Algebra and Topology, Joint Mathematics Meetings [Upcoming]{.current-badge}]{.tr-venue}
+:::
+
+:::
+
+::: {.talk-group}
+[*p*-torsion invariants of Abelian Varieties over finite fields]{.talk-title}
+
+::: {.talk-row}
+[May 2025]{.tr-date} [Special Session on Topics in Number Theory and Arithmetic Geometry, AMS Spring Western Sectional Meeting]{.tr-venue}
+:::
+
+:::
+
+::: {.talk-group}
+[Strata intersections in some unitary Shimura varieties]{.talk-title} [6 talks]{.talk-count}
+
+::: {.talk-row}
+[Jan 2025]{.tr-date} [Algebra and Number Theory Seminar, University of Arizona]{.tr-venue}
+:::
+
+::: {.talk-row}
+[Oct 2024]{.tr-date} [Number Theory Seminar, The Ohio State University]{.tr-venue}
+:::
+
+<details class="talk-more">
+<summary>4 earlier</summary>
+
+::: {.talk-row}
+[Oct 2024]{.tr-date} [Algebra and Number Theory Seminar, UC Santa Cruz]{.tr-venue}
+:::
+
+::: {.talk-row}
+[Jun 2024]{.tr-date} [Connecticut Summer School in Number Theory (CTNT) Conference]{.tr-venue}
+:::
+
+::: {.talk-row}
+[Apr 2024]{.tr-date} [Underrepresented Students in Topology and Algebra Research Symposium (USTARS)]{.tr-venue}
+:::
+
+::: {.talk-row}
+[May 2023]{.tr-date} [Special Session on Research in Mathematics by Early Career Graduate Students, AMS Spring Western Sectional Meeting]{.tr-venue}
+:::
+
+</details>
+
+:::
+
+::: {.talk-group}
+[*q*-Frobenius Trace distributions of Abelian varieties]{.talk-title} [9 talks]{.talk-count}
+
+::: {.talk-row}
+[Nov 2024]{.tr-date} [Arithmetic Geometry Seminar, CUNY Graduate Center]{.tr-venue}
+:::
+
+::: {.talk-row}
+[Oct 2024]{.tr-date} [Number Theory Seminar, Oklahoma State University]{.tr-venue}
+:::
+
+<details class="talk-more">
+<summary>7 earlier</summary>
+
+::: {.talk-row}
+[Sep 2024]{.tr-date} [Indian Institute of Technology Hyderabad, India]{.tr-venue}
+:::
+
+::: {.talk-row}
+[May 2024]{.tr-date} [Algebra and Number Theory Seminar, UC Santa Cruz]{.tr-venue}
+:::
+
+::: {.talk-row}
+[Apr 2024]{.tr-date} [Math for All conference [Virtual poster]{.tag}]{.tr-venue}
+:::
+
+::: {.talk-row}
+[Feb 2024]{.tr-date} [The Golden Section of the Mathematical Association of America (MAA) [Poster]{.tag}]{.tr-venue}
+:::
+
+::: {.talk-row}
+[Dec 2023]{.tr-date} [West Coast Number Theory (WCNT) Conference]{.tr-venue}
+:::
+
+::: {.talk-row}
+[Mar 2023]{.tr-date} [Underrepresented Students in Topology and Algebra Research Symposium (USTARS)]{.tr-venue}
+:::
+
+::: {.talk-row}
+[Jan 2023]{.tr-date} [Special Session on Rethinking Number Theory, Joint Mathematics Meetings]{.tr-venue}
+:::
+
+</details>
+
+:::
+
+::: {.talk-group}
+[The Brauer group of stacky 𝒴₀(2)]{.talk-title}
+
+::: {.talk-row}
+[May 2024]{.tr-date} [AMS Contributed Paper Session, AMS Spring Western Sectional Meeting]{.tr-venue}
+:::
+
+:::
+
+[Undergraduate Talks]{.year-head .talks-gap}
+
+::: {.talk-group}
+[Introducing Moduli Spaces]{.talk-title} [3 talks]{.talk-count}
+
+::: {.talk-row}
+[Nov 2026]{.tr-date} [MSCS Colloquium, St. Olaf College]{.tr-venue}
+:::
+
+::: {.talk-row}
+[Jan 2026]{.tr-date} [Tour of Math and Stats, Carleton College]{.tr-venue}
+:::
+
+::: {.talk-row}
+[Feb 2023]{.tr-date} [Undergraduate Colloquium, UC Santa Cruz]{.tr-venue}
+:::
+
+:::
+
+::: {.talk-group}
+[Rational Triangles and Algebraic Curves]{.talk-title}
+
+::: {.talk-row}
+[Apr 2025]{.tr-date} [Carleton College]{.tr-venue}
+:::
+
+:::
+
+:::
 
 :::

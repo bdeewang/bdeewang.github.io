@@ -868,3 +868,30 @@ div.callout.contact-box .callout-body-container p { margin: 0; line-height: 1.95
 // Credit line at the bottom (same size as the quote on the home page)
 .credit { display: block; font-size: 0.94rem; color: $muted-color; border-top: 1px solid rgba(255, 255, 255, 0.12); padding-top: 0.9rem; }
 .credit a { color: $muted-color; }
+
+// ---------------------------------------------------------------------------
+// Talks tab (travel.qmd): each talk title once, then one row per venue with the date in a column.
+// Research talks show the two most recent venues and fold the rest under "Show N earlier".
+// ---------------------------------------------------------------------------
+.talks .tag { margin-left: 0.4rem; }
+#quarto-content .panel-tabset .talks p:has(> .talks-gap) { margin-top: 2.2rem; }   // space before "Undergraduate Talks"
+.talks .talk-group { margin: 0.4rem 0 1.1rem; }
+.talks p:has(> .talk-title) { margin: 0 0 0.25rem !important; }
+.talks .talk-title { display: inline; font-weight: 700; }
+.talks .talk-count { margin-left: 0.5rem; font-size: 0.85rem; color: $muted-color; }   // "5 talks"
+.talks .talk-row p { margin: 0 0 0.15rem !important; position: relative; padding-left: 6.2rem; }
+.talks .tr-date { position: absolute; left: 0; top: 0.1rem; color: $muted-color; font-size: 0.9rem; }
+.talks details.talk-more { margin: 0.1rem 0 0; }
+.talks details.talk-more > summary {
+  padding-left: 6.2rem; font-size: 0.85rem; color: $muted-color !important; font-weight: 400 !important;
+  list-style: none; cursor: pointer;
+}
+.talks details.talk-more > summary::-webkit-details-marker { display: none; }
+.talks details.talk-more > summary::before { content: "▸ Show "; }
+.talks details.talk-more[open] > summary::before { content: "▾ Hide "; }
+.talks details.talk-more > summary:hover { color: $link-hover-color !important; }
+@media (max-width: 575.98px) {   // phones: date above each venue
+  .talks .talk-row p { padding-left: 0; }
+  .talks .tr-date { position: static; display: block; }
+  .talks details.talk-more > summary { padding-left: 0; }
+}
