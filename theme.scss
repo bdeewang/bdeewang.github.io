@@ -952,8 +952,10 @@ div.callout.contact-box .callout-body-container p { margin: 0; line-height: 1.95
 // ---------------------------------------------------------------------------
 body.section-teaching .pub-row { grid-template-columns: 6.4rem 1fr; margin-bottom: 0.75rem; }
 body.section-teaching .pub-row .pub-year { font-size: 0.9rem; }
-body.section-teaching .pub-meta a,
-body.section-teaching .pub-auth a { color: var(--accent); }
+body.section-teaching .pub-meta a { color: var(--accent); }
+body.section-teaching .pub-auth a { color: inherit; }   // links in grey detail lines stay grey (e.g. edge-DS)
+body.section-teaching .pub-meta a:hover,
+body.section-teaching .pub-auth a:hover { color: $link-hover-color; text-decoration-color: $link-hover-color !important; }   // turn fully yellow on hover, like arXiv/DOI
 body.section-teaching .pub-body a:not(.tab-ref) { text-decoration-color: color-mix(in srgb, currentColor 40%, transparent); }
 body.section-teaching p:has(> .group-head) + .pub-row,
 body.section-teaching p:has(> .tab-title) + .pub-row { margin-top: 0.3rem; }
@@ -961,7 +963,9 @@ body.section-teaching p:has(> .tab-title) + .pub-row { margin-top: 0.3rem; }
 body.section-teaching .two-col p:has(> .tab-title) { margin-bottom: 0.5rem; }   // "Carleton College", "UC Santa Cruz"
 body.section-teaching .two-col .talks .talk-group { margin: 0 0 0.9rem; }
 body.section-teaching .two-col .talks .talk-row p { padding-left: 7rem; }
+body.section-teaching .two-col .talks .tr-venue { font-size: 0.9rem; }   // same size as arXiv/DOI and the term dates
 body.section-teaching .two-col .talks .tr-venue a { color: var(--accent); }
+body.section-teaching .two-col .talks .tr-venue a:hover { color: $link-hover-color; }   // turn fully yellow on hover, like arXiv/DOI
 body.section-teaching .nolink,
 body.section-teaching .upnote { color: $muted-color; }   // unlinked "syllabus", "Upcoming", "two sections"
 @media (max-width: 575.98px) {
@@ -976,3 +980,14 @@ body.section-teaching .course-code { margin-left: 0.5rem; font-size: 0.85rem; co
 #quarto-content h3 a.h3-toggle { color: inherit; font-weight: inherit; text-decoration: none; }
 #quarto-content h3 a.h3-toggle::before { content: "▸"; display: inline-block; margin-right: 0.4em; font-size: 0.85em; transition: transform 0.2s; }
 #quarto-content h3 a.h3-toggle[aria-expanded="true"]::before { transform: rotate(90deg); }
+
+// Talks & Travel › Travel: past years slide open like the abstracts ("▸ 2025-26")
+.year-toggle {
+  display: block; margin: 0.75rem 0 0; font-weight: 700; font-size: 1.111rem;
+  color: var(--accent) !important; text-decoration: none !important;
+}
+.year-toggle::before { content: "▸"; display: inline-block; margin-right: 0.4em; font-size: 1.1em; line-height: 1; transition: transform 0.2s; }
+.year-toggle[aria-expanded="true"]::before { transform: rotate(90deg); }
+p:has(> .year-toggle) { margin: 0; }
+.year-rows > ul { margin-top: 0.78rem; margin-bottom: 0; }
+.year-rows { padding-bottom: 0.1rem; }

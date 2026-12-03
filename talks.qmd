@@ -10,7 +10,7 @@ aliases:
      In Talks: each talk title once, newest first, then one ::: {.talk-row} per venue. In Research Talks,
      venues after the first two go in a ::: {#more-N .collapse} block, opened by the "Show N earlier" link above it.
      In Travel: newest first. The current academic year is a [2026-27]{.year-head} line;
-     past years are fold-open <details> blocks. -->
+     past years fold open: a [2025-26](#yr-2025-26){.year-toggle …} line, then ::: {#yr-2025-26 .collapse} with the list. -->
 
 A list of my talks, along with the conferences, workshops and seminars I have attended or spoken at, in reverse chronological order.
 
@@ -209,17 +209,16 @@ A list of my talks, along with the conferences, workshops and seminars I have at
 - (Nov 30) Colloquium talk at St. Olaf College, MN
 - (Oct 19-22) Attending [K3 Surfaces over Finite Fields](https://icerm.brown.edu/program/semester_research_cluster/sp-f26-rc1) at ICERM in Providence, RI
 
-<details>
-<summary>2025-26</summary>
+[2025-26](#yr-2025-26){.year-toggle data-bs-toggle="collapse" data-bs-target="#yr-2025-26" role="button" aria-expanded="false"}
 
+::: {#yr-2025-26 .collapse .year-rows}
 - (Aug 5–8) Attending [MAA MathFest](https://maa.org/event/mathfest/) Boston, MA
 - (Jul 27–31) Attending [REUF](https://reuf.aimath.org/) at AIM in Pasadena, CA
+:::
 
-</details>
+[2024-25](#yr-2024-25){.year-toggle data-bs-toggle="collapse" data-bs-target="#yr-2024-25" role="button" aria-expanded="false"}
 
-<details>
-<summary>2024-25</summary>
-
+::: {#yr-2024-25 .collapse .year-rows}
 - (Jul 27–Aug 1) Attending [Algebraic Geometry SRI 2025](https://sites.google.com/view/2025summerinstitute) in Fort Collins, CO
 - (May 16–18) Attending [AWM Research Symposium](https://awm-math.org/meetings/awm-research-symposium/2025-schedule/) in Madison, WI
   - Co-Organising *Special Session on Rethinking Number Theory*
@@ -237,12 +236,11 @@ A list of my talks, along with the conferences, workshops and seminars I have at
 - (Oct 10) Seminar talk at [Oklahoma State University](https://www.mathdept.okstate.edu/announce/), OK
 - (Oct 7; online) Seminar talk at [The Ohio State University](https://research.math.osu.edu/numbertheory/), OH
 - (Sep 11) Seminar talk at IIT Hyderabad, India
+:::
 
-</details>
+[2023-24](#yr-2023-24){.year-toggle data-bs-toggle="collapse" data-bs-target="#yr-2023-24" role="button" aria-expanded="false"}
 
-<details>
-<summary>2023-24</summary>
-
+::: {#yr-2023-24 .collapse .year-rows}
 - (Jun 14–16) Speaking at [CTNT Conference](https://ctnt-summer.math.uconn.edu/conference-24/) at University of Connecticut, CT
 - (May 4–5) Speaking at [AMS Spring Western Sectional Meeting](https://www.ams.org/meetings/sectional/2299_program.html), San Francisco, CA
 - (Apr 20–21) Speaking at & Attending [USTARS](https://www.ryanmoruzzi.com/ustars) at University of Iowa, IA
@@ -259,12 +257,11 @@ A list of my talks, along with the conferences, workshops and seminars I have at
 - (Sep 30–Oct 2) Attending [AWM Research Symposium](https://awm-math.org/meetings/awm-research-symposium/2023-schedule/) in Atlanta, GA
   - Co-Organising *Special Session on Rethinking Number Theory*
   - (Sep 30) Speaking in *Special Session on Rethinking Number Theory*
+:::
 
-</details>
+[2022-23](#yr-2022-23){.year-toggle data-bs-toggle="collapse" data-bs-target="#yr-2022-23" role="button" aria-expanded="false"}
 
-<details>
-<summary>2022-23</summary>
-
+::: {#yr-2022-23 .collapse .year-rows}
 - (Jun 4–10) Attending [AMS’s MRC: Explicit Computations with Stacks](https://www.ams.org/learning-careers/profdev/research-communities/2023MRC-Stacks) at Java Center, NY
 - (May 6) Speaking at [AMS Spring Western Sectional Meeting](https://www.ams.org/meetings/sectional/2299_program.html), Fresno, CA
 - (Mar 22–24) Attending [CIME: Mentoring for Equity](https://www.slmath.org/workshops/1059) at MSRI/SLMath, Berkeley, CA
@@ -273,49 +270,43 @@ A list of my talks, along with the conferences, workshops and seminars I have at
 - (Feb 6–10) Attending [Introductory Workshop: Diophantine Geometry](https://www.slmath.org/workshops/977) at MSRI/SLMath, Berkeley, CA
 - (Jan 4–7) Attending [Joint Mathematics Meetings](https://jointmathematicsmeetings.org/meetings/national/jmm2023/2270_program.html) in Boston, MA
   - (Jan 4) Speaking at [Special Session on Rethinking Number Theory](https://meetings.ams.org/math/jmm2023/meetingapp.cgi/Paper/18066)
+:::
 
-</details>
+[2021-22](#yr-2021-22){.year-toggle data-bs-toggle="collapse" data-bs-target="#yr-2021-22" role="button" aria-expanded="false"}
 
-<details>
-<summary>2021-22</summary>
-
+::: {#yr-2021-22 .collapse .year-rows}
 - (Jun 20–Jul 1; online) Attending [Rethinking Number Theory 3](https://sites.google.com/view/rethinkingnumbertheory-3/projects)
 - (Mar 5–9) Attending [Arizona Winter School: Automorphic Forms Beyond GL2](https://swc-math.github.io/aws/2022/index.html) at University of Arizona, AZ
+:::
 
-</details>
+[2020-21](#yr-2020-21){.year-toggle data-bs-toggle="collapse" data-bs-target="#yr-2020-21" role="button" aria-expanded="false"}
 
-<details>
-<summary>2020-21</summary>
-
+::: {#yr-2020-21 .collapse .year-rows}
 - (Aug 2–10; online) Attending [CIMPA Research School: *Hodge Theory and p-adic Hodge Theory*](https://cimparesearchschool.eventos.cimat.mx/)
 - (Jul 12–16, 26-30; online) Attending [PCMI Graduate Summer School](https://www.ias.edu/pcmi/programs/pcmi-2021-graduate-summer-school), Weeks 1 & 3
 - (Jul 12–23; online) Attending [Rethinking Number Theory 2](https://sites.google.com/view/rethinkingnumbertheory-2/projects)
 - (Jun 14–18; online) Attending [Berkeley RTG (Number Theory and Arithmetic Geometry) Research Workshop](https://sites.google.com/berkeley.edu/rtgworkshop2021/home)
 - (Jun 7–18; online) Attending [MSRI Summer Graduate School: *Sparsity of Algebraic Points*](https://www.slmath.org/summer-schools/962)
 - (Apr 23–26; online) Attending [paraDIGMS Spring Conference](https://www.imsi.institute/activities/paradigms-spring-2021/)
+:::
 
-</details>
+[2019-20](#yr-2019-20){.year-toggle data-bs-toggle="collapse" data-bs-target="#yr-2019-20" role="button" aria-expanded="false"}
 
-<details>
-<summary>2019-20</summary>
-
+::: {#yr-2019-20 .collapse .year-rows}
 - (Jun 8–14; online) Attending [Connecticut Summer School in Number Theory](https://ctnt-summer.math.uconn.edu/about-ctnt2020-online/)
+:::
 
-</details>
+[2017-19](#yr-2017-19){.year-toggle data-bs-toggle="collapse" data-bs-target="#yr-2017-19" role="button" aria-expanded="false"}
 
-<details>
-<summary>2017-19</summary>
-
+::: {#yr-2017-19 .collapse .year-rows}
 - (Mar 11–13 2019) Attending International Conference on Number Theory at IISER Thiruvananthapuram, India
+:::
 
-</details>
+[2012-16](#yr-2012-16){.year-toggle data-bs-toggle="collapse" data-bs-target="#yr-2012-16" role="button" aria-expanded="false"}
 
-<details>
-<summary>2012-16</summary>
-
+::: {#yr-2012-16 .collapse .year-rows}
 - (Jun 8–26 2015) Attending [SPIM](https://www.hri.res.in/~spim/2015/) at HRI, Prayagraj (Allahabad), India
 - (May 19–Jun 14 2014) Attending [MTTS](https://mtts.org.in/programme/mtts-2014), Level O at RIE Mysore, India
-
-</details>
+:::
 
 :::
