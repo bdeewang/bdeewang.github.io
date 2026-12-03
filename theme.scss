@@ -933,3 +933,27 @@ div.callout.contact-box .callout-body-container p { margin: 0; line-height: 1.95
   --bs-btn-active-bg: color-mix(in srgb, var(--accent) 26%, transparent) !important;
 }
 .entry-meta .abstract-toggle::after { content: none !important; }   // no ▾ after "View"
+
+// ---------------------------------------------------------------------------
+// Teaching page (teaching.qmd): rows with a term/year column, like Articles and Talks
+// ---------------------------------------------------------------------------
+body.section-teaching .pub-row { grid-template-columns: 6.4rem 1fr; margin-bottom: 0.75rem; }
+body.section-teaching .pub-row .pub-year { font-size: 0.9rem; }
+body.section-teaching .pub-meta a,
+body.section-teaching .pub-auth a { color: var(--accent); }
+body.section-teaching .pub-body a:not(.tab-ref) { text-decoration-color: color-mix(in srgb, currentColor 40%, transparent); }
+body.section-teaching p:has(> .group-head) + .pub-row,
+body.section-teaching p:has(> .tab-title) + .pub-row { margin-top: 0.3rem; }
+// Courses tab: course name + code, then one row per term with its links
+body.section-teaching .two-col p:has(> .tab-title) { margin-bottom: 0.5rem; }   // "Carleton College", "UC Santa Cruz"
+body.section-teaching .two-col .talks .talk-group { margin: 0 0 0.9rem; }
+body.section-teaching .two-col .talks .talk-row p { padding-left: 7rem; }
+body.section-teaching .two-col .talks .tr-venue a { color: var(--accent); }
+body.section-teaching .nolink,
+body.section-teaching .upnote { color: $muted-color; }   // unlinked "syllabus", "Upcoming", "two sections"
+@media (max-width: 575.98px) {
+  body.section-teaching .pub-row { grid-template-columns: 1fr; }
+  body.section-teaching .two-col .talks .talk-row p { padding-left: 6.6rem !important; }   // term and links stay on one line
+  body.section-teaching .two-col .talks .tr-date { position: absolute !important; display: inline !important; }
+}
+body.section-teaching .course-code { margin-left: 0.5rem; font-size: 0.85rem; color: $muted-color; }   // "MATH 288A" after a course name (TA & Tutoring)

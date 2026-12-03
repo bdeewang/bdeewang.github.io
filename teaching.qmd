@@ -11,51 +11,198 @@ One section each of Calculus 3 (MATH 210) and Error-Correcting Codes (MATH 295)
 
 This page collects my teaching, both as instructor of record and as a teaching assistant, along with my broader work in pedagogy: professional development, course design, and training other teaching assistants.
 
+<!-- Each tab lists rows: ::: {.pub-row} with a year/term column (.pub-year), then the entry.
+     Courses: per course a ::: {.talk-group} (name + code), then one ::: {.talk-row} per term
+     ([term]{.tr-date} [links]{.tr-venue}); mark the current term with [Current]{.current-badge}
+     and future terms with [*Upcoming*]{.upnote}. -->
+
 ::: {.panel-tabset}
 
 ## Courses
 
-[Instructor of Record]{.tab-title}
-
 :::: {.two-col}
 ::: {}
-### Carleton College
+[Carleton College]{.tab-title}
 
-- MATH 232 **Linear Algebra**, [Spring 2027]{.small}
-- MATH 210 **Calculus 3**, [Spring 2027]{.small}
-- MATH 295 **Error-correcting Codes** [Current]{.current-badge}\
-  [Winter 2027: syllabus]{.course-terms}
-- MATH 210 **Calculus 3** [Current]{.current-badge}\
-  [Winter 2027: syllabus  ·  Spring 2026: [syllabus](documents/syllabi/Carleton/Syllabus_MATH210_S26.pdf), [desmos gallery](https://www.desmos.com/gallery/0a5f0f8c-b6ea-4c14-90dd-203a631b9010)]{.course-terms}
-- MATH 232 **Linear Algebra**\
-  [Fall 2026: [syllabus](documents/syllabi/Carleton/Syllabus_MATH232_F26.pdf), [desmos gallery](https://www.desmos.com/gallery/35d866c7-429f-4857-a42f-794c51303fd7)]{.course-terms}
-- MATH 120 **Calculus 2**\
-  [Fall 2026: [syllabus](documents/syllabi/Carleton/Syllabus_MATH120_F26.pdf), [desmos gallery](https://www.desmos.com/gallery/661c8376-b27e-4308-a798-f1067e056853)  ·  Spring 2026: [syllabus](documents/syllabi/Carleton/Syllabus_MATH120_S26.pdf)]{.course-terms}
-- MATH 282 **Number Theory**\
-  [Winter 2026: [syllabus](documents/syllabi/Carleton/Syllabus_MATH282_W26.pdf), [notes](documents/notes/MATH282_LectureNotes_W26.pdf)]{.course-terms}
-- MATH 111 **Introduction to Calculus**\
-  [Winter 2026: [syllabus](documents/syllabi/Carleton/Syllabus_MATH111_W26.pdf), [notes](documents/notes/MATH111_CombinedNotes_W26.pdf)  ·  Fall 2025: [syllabus](documents/syllabi/Carleton/Syllabus_MATH111_F25.pdf)]{.course-terms}
+::: {.talks}
+::: {.talk-group}
+[Calculus 3]{.talk-title} [MATH 210]{.talk-count}
+
+::: {.talk-row}
+[Spring 2027]{.tr-date} [ [*Upcoming*]{.upnote}]{.tr-venue}
+:::
+
+::: {.talk-row}
+[Winter 2027]{.tr-date} [[syllabus]{.nolink} [Current]{.current-badge}]{.tr-venue}
+:::
+
+::: {.talk-row}
+[Spring 2026]{.tr-date} [[syllabus](documents/syllabi/Carleton/Syllabus_MATH210_S26.pdf), [desmos gallery](https://www.desmos.com/gallery/0a5f0f8c-b6ea-4c14-90dd-203a631b9010)]{.tr-venue}
+:::
+
+:::
+
+::: {.talk-group}
+[Linear Algebra]{.talk-title} [MATH 232]{.talk-count}
+
+::: {.talk-row}
+[Spring 2027]{.tr-date} [ [*Upcoming*]{.upnote}]{.tr-venue}
+:::
+
+::: {.talk-row}
+[Fall 2026]{.tr-date} [[syllabus](documents/syllabi/Carleton/Syllabus_MATH232_F26.pdf), [desmos gallery](https://www.desmos.com/gallery/35d866c7-429f-4857-a42f-794c51303fd7)]{.tr-venue}
+:::
+
+:::
+
+::: {.talk-group}
+[Error-correcting Codes]{.talk-title} [MATH 295]{.talk-count}
+
+::: {.talk-row}
+[Winter 2027]{.tr-date} [[syllabus]{.nolink} [Current]{.current-badge}]{.tr-venue}
+:::
+
+:::
+
+::: {.talk-group}
+[Calculus 2]{.talk-title} [MATH 120]{.talk-count}
+
+::: {.talk-row}
+[Fall 2026]{.tr-date} [[syllabus](documents/syllabi/Carleton/Syllabus_MATH120_F26.pdf), [desmos gallery](https://www.desmos.com/gallery/661c8376-b27e-4308-a798-f1067e056853)]{.tr-venue}
+:::
+
+::: {.talk-row}
+[Spring 2026]{.tr-date} [[syllabus](documents/syllabi/Carleton/Syllabus_MATH120_S26.pdf)]{.tr-venue}
+:::
+
+:::
+
+::: {.talk-group}
+[Number Theory]{.talk-title} [MATH 282]{.talk-count}
+
+::: {.talk-row}
+[Winter 2026]{.tr-date} [[syllabus](documents/syllabi/Carleton/Syllabus_MATH282_W26.pdf), [notes](documents/notes/MATH282_LectureNotes_W26.pdf)]{.tr-venue}
+:::
+
+:::
+
+::: {.talk-group}
+[Introduction to Calculus]{.talk-title} [MATH 111]{.talk-count}
+
+::: {.talk-row}
+[Winter 2026]{.tr-date} [[syllabus](documents/syllabi/Carleton/Syllabus_MATH111_W26.pdf), [notes](documents/notes/MATH111_CombinedNotes_W26.pdf)]{.tr-venue}
+:::
+
+::: {.talk-row}
+[Fall 2025]{.tr-date} [[syllabus](documents/syllabi/Carleton/Syllabus_MATH111_F25.pdf) · [two sections]{.upnote}]{.tr-venue}
+:::
+
+:::
+
+:::
 :::
 
 ::: {}
-### UC Santa Cruz
+[UC Santa Cruz]{.tab-title}
 
-- MATH 134 **Cryptography**\
-  [Summer 2025: [syllabus](documents/syllabi/UCSC/Syllabus_MATH134_X25.pdf)]{.course-terms}
-- MATH 3 **Precalculus**\
-  [Summer 2025: [syllabus](documents/syllabi/UCSC/Syllabus_MATH3_X25.pdf)  ·  Summer 2020: [syllabus](documents/syllabi/UCSC/Syllabus_MATH3_X20.pdf)]{.course-terms}
-- MATH 11B **Calculus with Applications**\
-  [Summer 2024: [syllabus](documents/syllabi/UCSC/Syllabus_MATH11B_X24.pdf)  ·  Summer 2022: [syllabus](documents/syllabi/UCSC/Syllabus_MATH11B_X22.pdf)]{.course-terms}
-- MATH 181 **History of Mathematics**\
-  [Summer 2024: [syllabus](documents/syllabi/UCSC/Syllabus_MATH181_X24.pdf)]{.course-terms}
-- MATH 100 **Introduction to Proof**\
-  [Winter 2024: [syllabus](documents/syllabi/UCSC/Syllabus_MATH100_W24.pdf), [notes](documents/notes/MATH100_LectureNotes_W24_Bhamidipati.pdf)  ·  Summer 2022: [syllabus](documents/syllabi/UCSC/Syllabus_MATH100_X22.pdf), [notes](documents/notes/MATH100_LectureNotes_X22_Bhamidipati.pdf)]{.course-terms}
-- MATH 105A **Real Analysis**\
-  [Summer 2023: [syllabus](documents/syllabi/UCSC/Syllabus_MATH105A_X23.pdf), [notes](documents/notes/MATH105A_LectureNotes_X23_Bhamidipati.pdf)  ·  Fall 2020: [syllabus](documents/syllabi/UCSC/Syllabus_MATH105A_F20.pdf)]{.course-terms}
-- MATH 103A **Complex Analysis**\
-  [Spring 2023: [syllabus](documents/syllabi/UCSC/Syllabus_MATH103A_S23.pdf), [notes](documents/notes/MATH103A_LectureNotes_S23_Bhamidipati.pdf)  ·  Spring 2022: [syllabus](documents/syllabi/UCSC/Syllabus_MATH103A_S22.pdf)]{.course-terms}
-- MATH 110 **Introduction to Number Theory**\
-  [Fall 2021: [syllabus](documents/syllabi/UCSC/Syllabus_MATH110_F21.pdf), [notes](documents/notes/MATH110_LectureNotes_F21_Bhamidipati.pdf)  ·  Summer 2021: [syllabus](documents/syllabi/UCSC/Syllabus_MATH110_X21.pdf)]{.course-terms}
+::: {.talks}
+::: {.talk-group}
+[Cryptography]{.talk-title} [MATH 134]{.talk-count}
+
+::: {.talk-row}
+[Summer 2025]{.tr-date} [[syllabus](documents/syllabi/UCSC/Syllabus_MATH134_X25.pdf)]{.tr-venue}
+:::
+
+:::
+
+::: {.talk-group}
+[Precalculus]{.talk-title} [MATH 3]{.talk-count}
+
+::: {.talk-row}
+[Summer 2025]{.tr-date} [[syllabus](documents/syllabi/UCSC/Syllabus_MATH3_X25.pdf)]{.tr-venue}
+:::
+
+::: {.talk-row}
+[Summer 2020]{.tr-date} [[syllabus](documents/syllabi/UCSC/Syllabus_MATH3_X20.pdf)]{.tr-venue}
+:::
+
+:::
+
+::: {.talk-group}
+[Calculus with Applications]{.talk-title} [MATH 11B]{.talk-count}
+
+::: {.talk-row}
+[Summer 2024]{.tr-date} [[syllabus](documents/syllabi/UCSC/Syllabus_MATH11B_X24.pdf)]{.tr-venue}
+:::
+
+::: {.talk-row}
+[Summer 2022]{.tr-date} [[syllabus](documents/syllabi/UCSC/Syllabus_MATH11B_X22.pdf)]{.tr-venue}
+:::
+
+:::
+
+::: {.talk-group}
+[History of Mathematics]{.talk-title} [MATH 181]{.talk-count}
+
+::: {.talk-row}
+[Summer 2024]{.tr-date} [[syllabus](documents/syllabi/UCSC/Syllabus_MATH181_X24.pdf)]{.tr-venue}
+:::
+
+:::
+
+::: {.talk-group}
+[Introduction to Proof]{.talk-title} [MATH 100]{.talk-count}
+
+::: {.talk-row}
+[Winter 2024]{.tr-date} [[syllabus](documents/syllabi/UCSC/Syllabus_MATH100_W24.pdf), [notes](documents/notes/MATH100_LectureNotes_W24_Bhamidipati.pdf)]{.tr-venue}
+:::
+
+::: {.talk-row}
+[Summer 2022]{.tr-date} [[syllabus](documents/syllabi/UCSC/Syllabus_MATH100_X22.pdf), [notes](documents/notes/MATH100_LectureNotes_X22_Bhamidipati.pdf)]{.tr-venue}
+:::
+
+:::
+
+::: {.talk-group}
+[Real Analysis]{.talk-title} [MATH 105A]{.talk-count}
+
+::: {.talk-row}
+[Summer 2023]{.tr-date} [[syllabus](documents/syllabi/UCSC/Syllabus_MATH105A_X23.pdf), [notes](documents/notes/MATH105A_LectureNotes_X23_Bhamidipati.pdf)]{.tr-venue}
+:::
+
+::: {.talk-row}
+[Fall 2020]{.tr-date} [[syllabus](documents/syllabi/UCSC/Syllabus_MATH105A_F20.pdf)]{.tr-venue}
+:::
+
+:::
+
+::: {.talk-group}
+[Complex Analysis]{.talk-title} [MATH 103A]{.talk-count}
+
+::: {.talk-row}
+[Spring 2023]{.tr-date} [[syllabus](documents/syllabi/UCSC/Syllabus_MATH103A_S23.pdf), [notes](documents/notes/MATH103A_LectureNotes_S23_Bhamidipati.pdf)]{.tr-venue}
+:::
+
+::: {.talk-row}
+[Spring 2022]{.tr-date} [[syllabus](documents/syllabi/UCSC/Syllabus_MATH103A_S22.pdf)]{.tr-venue}
+:::
+
+:::
+
+::: {.talk-group}
+[Introduction to Number Theory]{.talk-title} [MATH 110]{.talk-count}
+
+::: {.talk-row}
+[Fall 2021]{.tr-date} [[syllabus](documents/syllabi/UCSC/Syllabus_MATH110_F21.pdf), [notes](documents/notes/MATH110_LectureNotes_F21_Bhamidipati.pdf)]{.tr-venue}
+:::
+
+::: {.talk-row}
+[Summer 2021]{.tr-date} [[syllabus](documents/syllabi/UCSC/Syllabus_MATH110_X21.pdf)]{.tr-venue}
+:::
+
+:::
+
+:::
 :::
 ::::
 
@@ -65,85 +212,326 @@ This page collects my teaching, both as instructor of record and as a teaching a
 
 [Programmes & Fellowships]{.group-head}
 
-- **[Project NExT](https://maa.org/maa-project-next/)** [Current]{.current-badge}\
-  [Fellow, Silver '26 cohort · Mathematical Association of America]{.entry-meta}
-- **[Research Experiences for Undergraduate Faculty (REUF)](https://reuf.aimath.org/)**\
-  [Participant · American Institute of Mathematics · July 2026 · Project: *Formalising Mathematics in Lean*]{.entry-meta}
-- **[Graduate Pedagogy Fellow](https://tlc.ucsc.edu/programs/graduate-pedagogy-fellows/)**, Mathematics\
-  [Teaching & Learning Center · UC Santa Cruz · Winter–Spring 2024]{.entry-meta}
-- **[Educational Group for Enrichment in Data Science](https://sites.google.com/ucsc.edu/edgedsprogram/) (edge-DS)**\
-  [[Foundations Scholar](https://sites.google.com/ucsc.edu/edgedsprogram/foundation-scholars) 2023–⁠24 · [Interdisciplinary Scholar](https://sites.google.com/ucsc.edu/edgedsprogram/interdisciplinary-fellows) 2024–⁠25 · [Integration Program](https://sites.google.com/ucsc.edu/edgedsprogram/integration-program) Summer 2025]{.entry-meta}
+::: {.pub-row}
+[2026–27]{.pub-year}
+
+::: {.pub-body}
+**[Project NExT](https://maa.org/maa-project-next/)** [Current]{.current-badge}\
+[Fellow, Silver '26 cohort · Mathematical Association of America]{.pub-auth}
+:::
+:::
+
+::: {.pub-row}
+[2026]{.pub-year}
+
+::: {.pub-body}
+**[Research Experiences for Undergraduate Faculty (REUF)](https://reuf.aimath.org/)**\
+[Participant · American Institute of Mathematics · July 2026 · Project: *Formalising Mathematics in Lean*]{.pub-auth}
+:::
+:::
+
+::: {.pub-row}
+[2024]{.pub-year}
+
+::: {.pub-body}
+**[Graduate Pedagogy Fellow](https://tlc.ucsc.edu/programs/graduate-pedagogy-fellows/)**, Mathematics\
+[Teaching & Learning Center · UC Santa Cruz · Winter–Spring 2024]{.pub-auth}
+:::
+:::
+
+::: {.pub-row}
+[2023–25]{.pub-year}
+
+::: {.pub-body}
+**[Educational Group for Enrichment in Data Science](https://sites.google.com/ucsc.edu/edgedsprogram/) (edge-DS)**\
+[[Foundations Scholar](https://sites.google.com/ucsc.edu/edgedsprogram/foundation-scholars) 2023–24 · [Interdisciplinary Scholar](https://sites.google.com/ucsc.edu/edgedsprogram/interdisciplinary-fellows) 2024–25 · [Integration Program](https://sites.google.com/ucsc.edu/edgedsprogram/integration-program) Summer 2025]{.pub-auth}
+:::
+:::
 
 [Certificates & Workshops]{.group-head}\
 [Teaching & Learning Center, UC Santa Cruz]{.group-sub}
 
-- **Equity-Minded Mentoring Certificate**\
-  [Winter 2023]{.entry-meta}
-- **Integrated Course Design for Remote Instruction Certificate**\
-  [Spring 2020]{.entry-meta}
-- **Course Design & Delivery Certificate**\
-  [Spring 2020]{.entry-meta}
-- **Teaching for Equity Certificate**\
-  [Spring 2020]{.entry-meta}
-- **[Preparing for Inclusive Teaching](https://tlc.ucsc.edu/programs/preparing-for-inclusive-teaching/)**\
-  [Participant · Sep 2019, Sep 2020]{.entry-meta}
-- **Teaching as an Ethical Practice** (online)\
-  [Fall 2019]{.entry-meta}
+::: {.pub-row}
+[2023]{.pub-year}
+
+::: {.pub-body}
+**Equity-Minded Mentoring Certificate**\
+[Winter 2023]{.pub-auth}
+:::
+:::
+
+::: {.pub-row}
+[2020]{.pub-year}
+
+::: {.pub-body}
+**Integrated Course Design for Remote Instruction Certificate**\
+[Spring 2020]{.pub-auth}
+:::
+:::
+
+::: {.pub-row}
+[2020]{.pub-year}
+
+::: {.pub-body}
+**Course Design & Delivery Certificate**\
+[Spring 2020]{.pub-auth}
+:::
+:::
+
+::: {.pub-row}
+[2020]{.pub-year}
+
+::: {.pub-body}
+**Teaching for Equity Certificate**\
+[Spring 2020]{.pub-auth}
+:::
+:::
+
+::: {.pub-row}
+[2019–20]{.pub-year}
+
+::: {.pub-body}
+**[Preparing for Inclusive Teaching](https://tlc.ucsc.edu/programs/preparing-for-inclusive-teaching/)**\
+[Participant · Sep 2019, Sep 2020]{.pub-auth}
+:::
+:::
+
+::: {.pub-row}
+[2019]{.pub-year}
+
+::: {.pub-body}
+**Teaching as an Ethical Practice** (online)\
+[Fall 2019]{.pub-auth}
+:::
+:::
 
 ## Course Dev
 
 [Course Development]{.tab-title}
 
-- **[Curricular Innovation Grant](https://www.carleton.edu/news/stories/curricular-innovation-grants-2026/)** to develop MATH 295 *Error-correcting Codes*\
-  [Carleton College · 2026]{.entry-meta}
-- **Graduate Teaching Fellow**, *Online Course Development*\
-  [UC Santa Cruz · Spring 2024, Spring 2025]{.entry-meta}
-- **Graduate Student Researcher**, *Redesigning Calculus in the Life Sciences*\
-  [UC Santa Cruz · Summer 2021, 2023, 2024]{.entry-meta}
+::: {.pub-row}
+[2026]{.pub-year}
+
+::: {.pub-body}
+**[Curricular Innovation Grant](https://www.carleton.edu/news/stories/curricular-innovation-grants-2026/)** to develop MATH 295 *Error-correcting Codes*\
+[Carleton College]{.pub-auth}
+:::
+:::
+
+::: {.pub-row}
+[2024–25]{.pub-year}
+
+::: {.pub-body}
+**Graduate Teaching Fellow**, *Online Course Development*\
+[UC Santa Cruz · Spring 2024, Spring 2025]{.pub-auth}
+:::
+:::
+
+::: {.pub-row}
+[2021–24]{.pub-year}
+
+::: {.pub-body}
+**Graduate Student Researcher**, *Redesigning Calculus in the Life Sciences*\
+[UC Santa Cruz · Summers 2021, 2023, 2024]{.pub-auth}
+:::
+:::
 
 ## TA Training
 
 [Teaching Assistant Training]{.tab-title}
 
-- **Teaching Assistant, *Pedagogy of Mathematics***: MATH 288A (for TAs) and MATH 288B (for GSIs)\
-  [UC Santa Cruz · Winter 2023, Fall 2024 · also listed under [TA &amp; Tutoring](#ta-tutoring){.tab-ref}]{.entry-meta}
-- **[Preparing for Inclusive Teaching](https://tlc.ucsc.edu/programs/preparing-for-inclusive-teaching/)**\
-  [Graduate Student Facilitator · Teaching & Learning Center · UC Santa Cruz · Sep 2023, Sep 2024]{.entry-meta}
-- **[Summer GSI Peer Support Team](https://tlc.ucsc.edu/programs/summer-gsi-peer-support-team/)**\
-  [Teaching & Learning Center · UC Santa Cruz · Spring–Summer 2021]{.entry-meta}
+::: {.pub-row}
+[2023–24]{.pub-year}
+
+::: {.pub-body}
+**Teaching Assistant, *Pedagogy of Mathematics***: MATH 288A (for TAs) and MATH 288B (for GSIs)\
+[UC Santa Cruz · Winter 2023, Fall 2024 · also listed under [TA &amp; Tutoring](#ta-tutoring){.tab-ref}]{.pub-auth}
+:::
+:::
+
+::: {.pub-row}
+[2023–24]{.pub-year}
+
+::: {.pub-body}
+**[Preparing for Inclusive Teaching](https://tlc.ucsc.edu/programs/preparing-for-inclusive-teaching/)**\
+[Graduate Student Facilitator · Teaching & Learning Center · UC Santa Cruz · Sep 2023, Sep 2024]{.pub-auth}
+:::
+:::
+
+::: {.pub-row}
+[2021]{.pub-year}
+
+::: {.pub-body}
+**[Summer GSI Peer Support Team](https://tlc.ucsc.edu/programs/summer-gsi-peer-support-team/)**\
+[Teaching & Learning Center · UC Santa Cruz · Spring–Summer 2021]{.pub-auth}
+:::
+:::
 
 [Talks for TAs]{.group-head}
 
-- ***TA Orientation: Your First Day as a TA***, with [Jennifer Guerrero](https://sites.google.com/view/jennifer-s-guerrero/)\
-  [Math Summit 2024 · UC Santa Cruz · Sep 2024]{.entry-meta}
-- ***The Roles and Contributions of TAs*** (panel)\
-  [Panelist · Graduate Preparation Program · UC Santa Cruz · Aug 2021, 2022, 2023, 2024]{.entry-meta}
-- ***The Role of TAs in Transformative Education***, with Nandini Bhattacharya\
-  [Math Summit 2023 · UC Santa Cruz · Sep 2023]{.entry-meta}
+::: {.pub-row}
+[2024]{.pub-year}
+
+::: {.pub-body}
+***TA Orientation: Your First Day as a TA***, with [Jennifer Guerrero](https://sites.google.com/view/jennifer-s-guerrero/)\
+[Math Summit 2024 · UC Santa Cruz · Sep 2024]{.pub-auth}
+:::
+:::
+
+::: {.pub-row}
+[2021–24]{.pub-year}
+
+::: {.pub-body}
+***The Roles and Contributions of TAs*** (panel)\
+[Panelist · Graduate Preparation Program · UC Santa Cruz · Aug 2021, 2022, 2023, 2024]{.pub-auth}
+:::
+:::
+
+::: {.pub-row}
+[2023]{.pub-year}
+
+::: {.pub-body}
+***The Role of TAs in Transformative Education***, with Nandini Bhattacharya\
+[Math Summit 2023 · UC Santa Cruz · Sep 2023]{.pub-auth}
+:::
+:::
 
 ## TA &amp; Tutoring
 
 [Teaching Assistant]{.tab-title}
 
-**UC Santa Cruz**
+[UC Santa Cruz]{.group-head}
 
-- MATH 288A **Pedagogy of Mathematics (for TAs)**, [Fall 2024]{.small}
-- MATH 11A **Calculus with Applications**, [Fall 2023, Winter 2022]{.small}
-- MATH 105A **Real Analysis**, [Summer 2023]{.small}
-- MATH 288B **Pedagogy of Mathematics (for GSIs)**, [Winter 2023]{.small}
-- MATH 19A **Calculus for Sci., Eng., and Math.**, [Fall 2022]{.small}
-- MATH 111T **Algebra**, [Spring 2021]{.small}
-- MATH 100 **Introduction to Proof and Problem Solving**, [Winter 2021]{.small}
-- MATH 3 **Precalculus**, [Spring 2020, Fall 2019]{.small}
-- MATH 181 **History of Mathematics**, [Summer 2020, Winter 2020]{.small}
+::: {.pub-row}
+[Fall 2024]{.pub-year}
 
-**Shiv Nadar University**
+::: {.pub-body}
+**Pedagogy of Mathematics (for TAs)** [MATH 288A]{.course-code}
+:::
+:::
 
-- MAT260 **Linear Algebra**, [Fall 2015]{.small}
+::: {.pub-row}
+[Fall 2023]{.pub-year}
+
+::: {.pub-body}
+**Calculus with Applications** [MATH 11A]{.course-code}
+:::
+:::
+
+::: {.pub-row}
+[Summer 2023]{.pub-year}
+
+::: {.pub-body}
+**Real Analysis** [MATH 105A]{.course-code}
+:::
+:::
+
+::: {.pub-row}
+[Winter 2023]{.pub-year}
+
+::: {.pub-body}
+**Pedagogy of Mathematics (for GSIs)** [MATH 288B]{.course-code}
+:::
+:::
+
+::: {.pub-row}
+[Fall 2022]{.pub-year}
+
+::: {.pub-body}
+**Calculus for Sci., Eng., and Math.** [MATH 19A]{.course-code}
+:::
+:::
+
+::: {.pub-row}
+[Winter 2022]{.pub-year}
+
+::: {.pub-body}
+**Calculus with Applications** [MATH 11A]{.course-code}
+:::
+:::
+
+::: {.pub-row}
+[Spring 2021]{.pub-year}
+
+::: {.pub-body}
+**Algebra** [MATH 111T]{.course-code}
+:::
+:::
+
+::: {.pub-row}
+[Winter 2021]{.pub-year}
+
+::: {.pub-body}
+**Introduction to Proof and Problem Solving** [MATH 100]{.course-code}
+:::
+:::
+
+::: {.pub-row}
+[Summer 2020]{.pub-year}
+
+::: {.pub-body}
+**History of Mathematics** [MATH 181]{.course-code}
+:::
+:::
+
+::: {.pub-row}
+[Spring 2020]{.pub-year}
+
+::: {.pub-body}
+**Precalculus** [MATH 3]{.course-code}
+:::
+:::
+
+::: {.pub-row}
+[Winter 2020]{.pub-year}
+
+::: {.pub-body}
+**History of Mathematics** [MATH 181]{.course-code}
+:::
+:::
+
+::: {.pub-row}
+[Fall 2019]{.pub-year}
+
+::: {.pub-body}
+**Precalculus** [MATH 3]{.course-code}
+:::
+:::
+
+[Shiv Nadar University]{.group-head}
+
+::: {.pub-row}
+[Fall 2015]{.pub-year}
+
+::: {.pub-body}
+**Linear Algebra** [MAT260]{.course-code}
+:::
+:::
 
 [Tutor [· **Shiv Nadar University**]{.tab-title-plain}]{.tab-title}
 
-- MAT260 **Linear Algebra**, [Spring 2015]{.small}
-- MAT284 **Probability and Statistics**, [Spring 2015]{.small}
-- MAT101 **Calculus I**, [Fall 2014]{.small}
+::: {.pub-row}
+[Spring 2015]{.pub-year}
+
+::: {.pub-body}
+**Linear Algebra** [MAT260]{.course-code}
+:::
+:::
+
+::: {.pub-row}
+[Spring 2015]{.pub-year}
+
+::: {.pub-body}
+**Probability and Statistics** [MAT284]{.course-code}
+:::
+:::
+
+::: {.pub-row}
+[Fall 2014]{.pub-year}
+
+::: {.pub-body}
+**Calculus I** [MAT101]{.course-code}
+:::
+:::
+
 :::
