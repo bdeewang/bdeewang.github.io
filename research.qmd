@@ -132,15 +132,55 @@ Online synchronous learning–where scheduled synchronous contact time is held o
 :::
 :::
 
-## Math Education Projects
+## Math Education Projects {.pubs-h}
 
-- Proofs and Proof-writing at UC Santa Cruz [*(with Jennifer Guerrero)*]{.small}
-- Developing Online Courses at UC Santa Cruz [*(with Sophie Aiken, Malachi Alexander, Cheyenne Dowd, and Pedro Morales-Almazan)*]{.small}
-- Redesigning the Calculus for Life Sciences Courses at UC Santa Cruz [*(with Sophie Aiken, Malachi Alexander, Jennifer Guerrero, Ryan Pugh, David Rubinstein, and Nandini Bhattacharya and Pedro Morales-Almazan)*]{.small}
+::: {.pub-row}
+[2024–25]{.pub-year}
 
-## Theses
+::: {.pub-body}
+**Proofs and Proof-writing at UC Santa Cruz**\
+[with Jennifer Guerrero]{.pub-auth}\
+[*Principal Investigator* · Small-grants Program for Pedagogy Development, TLC, UC Santa Cruz]{.pub-meta}
+:::
+:::
 
-- [A *p*-adic Analytic Brauer group](https://escholarship.org/uc/item/0v35d5nr)\
-  [PhD Thesis, UC Santa Cruz]{.small}
-- [Motivic Integrals of Orbifolds](https://www.hse.ru/en/edu/vkr/296285338)\
-  [Master's Thesis, Higher School of Economics]{.small}
+::: {.pub-row}
+[2024–25]{.pub-year}
+
+::: {.pub-body}
+**Developing Online Courses at UC Santa Cruz**\
+[with Sophie Aiken, Malachi Alexander, Cheyenne Dowd, and Pedro Morales-Almazan]{.pub-auth}\
+[*Graduate Teaching Fellow* · Spring 2024, Spring 2025]{.pub-meta}
+:::
+:::
+
+::: {.pub-row}
+[2021–24]{.pub-year}
+
+::: {.pub-body}
+**Redesigning the Calculus for Life Sciences Courses at UC Santa Cruz**\
+[with Sophie Aiken, Malachi Alexander, Jennifer Guerrero, Ryan Pugh, David Rubinstein, Nandini Bhattacharya, and Pedro Morales-Almazan]{.pub-auth}\
+[*Graduate Student Researcher* · Summers 2021, 2023, 2024]{.pub-meta}
+:::
+:::
+
+## Theses {.pubs-h}
+
+::: {.pub-row}
+[2025]{.pub-year}
+
+::: {.pub-body}
+**A *p*-adic Analytic Brauer group**\
+[*PhD thesis* · UC Santa Cruz · advised by Martin Weissman]{.pub-meta}
+:::
+:::
+
+::: {.pub-row}
+[2019]{.pub-year}
+
+::: {.pub-body}
+**Motivic Integrals of Orbifolds**\
+[*Master's thesis* · HSE University · advised by Vadim Vologodsky]{.pub-meta}
+:::
+:::
+
