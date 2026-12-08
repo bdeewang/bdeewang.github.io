@@ -22,7 +22,7 @@ Email's the best way to get in touch: `bdeewang [at] carleton [dot] edu`
 <!-- "Currently" box: one row per area. Each row: label, then one item per line.
      Update the items each term; keep "Upcoming" to the next one or two things. -->
 :::: {.now-box}
-[Currently · Winter 2027]{.now-title}
+[Currently · Winter 2027]{.now-title} [[Central Time:](https://time.is/Northfield,_United_States){#time_is_link rel="nofollow"} []{#Northfield__United_States_z123}]{.now-clock}
 
 ::: {.now-row}
 [Teaching]{.now-label}
@@ -84,3 +84,10 @@ I subscribe to the following ([updated](https://fardila.com/#:~:text=Axiom%201.%
 ::: {.axiom-quote}
 *These statements should not sound revolutionary, and considering the current practices of the mathematical society, they are a pressing call to action.* [— Prof. Ardila Mantilla]{.aq-sig}
 :::
+
+```{=html}
+<script src="//widget.time.is/en-gb.js"></script>
+<script>
+time_is_widget.init({Northfield__United_States_z123:{template:"<span class=\"tt\">TIME</span> · DATE", time_format:"hours:minutes", date_format:"dayname, monthname dnum, year"}});
+</script>
+```

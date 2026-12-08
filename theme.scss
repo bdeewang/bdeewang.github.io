@@ -806,6 +806,17 @@ body.section-home { --accent: #{$resources}; --accent-dark: #{$resources-dark}; 
 }
 .now-box > p:has(> .now-title) { margin: 0 0 0.9rem !important; line-height: 1.2; }   // title centred above the first line
 .now-title { display: block; font-weight: 700; color: var(--accent); }
+// Live clock (time.is widget) on the right of the title line; own line on phones
+.now-box > p:has(> .now-clock) {
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline;
+  column-gap: 1.5rem; row-gap: 0.35rem;
+}
+.now-box > p:has(> .now-clock) .now-title { display: inline; }
+.now-clock { font-size: 0.85rem; color: $muted-color; font-weight: 400; }
+.now-clock a#time_is_link { color: $muted-color !important; text-decoration: none; }
+.now-clock a#time_is_link:hover { color: $link-hover-color !important; }
+.now-clock .tt { color: #d9d9d9; font-weight: 600; }
+@media (max-width: 575.98px) { .now-clock { flex-basis: 100%; } }
 .now-row {
   display: grid;
   grid-template-columns: 7.5rem 1fr;

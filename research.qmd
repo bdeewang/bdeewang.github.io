@@ -171,7 +171,7 @@ Online synchronous learning–where scheduled synchronous contact time is held o
 
 ::: {.pub-body}
 **A *p*-adic Analytic Brauer group**\
-[*PhD thesis* · UC Santa Cruz · advised by Martin Weissman]{.pub-meta}
+[*PhD thesis* · UC Santa Cruz]{.pub-meta}
 :::
 :::
 
@@ -180,7 +180,7 @@ Online synchronous learning–where scheduled synchronous contact time is held o
 
 ::: {.pub-body}
 **Motivic Integrals of Orbifolds**\
-[*Master's thesis* · HSE University · advised by Vadim Vologodsky]{.pub-meta}
+[*Master's thesis* · HSE University]{.pub-meta}
 :::
 :::
 
